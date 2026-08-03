@@ -8,7 +8,7 @@ height:45vh;
 min-height:360px;
 
 background:
-linear-gradient(rgba(13,31,22,.80),rgba(13,31,22,.80)),
+linear-gradient(rgba(26,14,12,.88),rgba(26,14,12,.75)),
 url("/images/agricultural/agri-hero.jpg");
 
 background-size:cover;
@@ -35,7 +35,7 @@ width:100%;
 
 display:inline-block;
 
-color:#78B428;
+color:var(--accent);
 
 font-size:.9rem;
 
@@ -88,7 +88,7 @@ MARKET HIGHLIGHT
 
 .market-highlight{
 
-    background:#fdf6e7;
+    background:var(--cream);
 
     padding: 30px 0 70px;
 
@@ -98,7 +98,7 @@ MARKET HIGHLIGHT
 
     background:#fff;
 
-    border:1px solid #f2c46d;
+    border:1px solid rgba(217,180,59,.35);
 
     border-radius:22px;
 
@@ -111,7 +111,7 @@ MARKET HIGHLIGHT
     gap:24px;
 
     box-shadow:0 10px 30px rgba(0,0,0,.05);
-    border-left:5px solid #f4b632;
+    border-left:5px solid var(--accent);
 
 
 }
@@ -121,7 +121,7 @@ MARKET HIGHLIGHT
     width:52px;
     height:52px;
 
-    background:#f4b632;
+   background:var(--accent);
 
     display:flex;
     align-items:center;
@@ -141,7 +141,7 @@ MARKET HIGHLIGHT
 
     font-weight:700;
 
-    color:#122033;
+    color:var(--text-dark);
 
     margin-bottom:8px;
 
@@ -166,7 +166,7 @@ COMPONENT SECTION
 
 padding:40px 0;
 
-background:#f7f9fc;
+background:var(--cream);
 
 }
 
@@ -182,7 +182,7 @@ margin:auto auto 60px;
 
 .section-heading span{
 
-color:#78B428;
+color:var(--accent);
 
 letter-spacing:2px;
 
@@ -201,7 +201,7 @@ font-family:"Manrope",sans-serif;
 font-size:2.3rem;
 
 
-color:#111827;
+color:var(--text-dark);
     
 margin:18px 0;
 
@@ -217,7 +217,7 @@ font-size:1.05rem;
 
 line-height:1.8;
 
-color:#64748b;
+color:var(--text-gray);
 
 }
 
@@ -237,13 +237,13 @@ gap:26px;
 
 .component-card{
 
-    background:#fff;
+    background:var(--surface);
 
     border-radius:20px;
 
     padding:30px;
 
-    border:1px solid #e7edf4;
+    border:1px solid rgba(26,14,12,.08);
 
     transition:.35s;
 
@@ -259,7 +259,7 @@ gap:26px;
 
     transform:translateY(-6px);
 
-    box-shadow:0 18px 40px rgba(0,0,0,.10);
+    box-shadow:var(--shadow-md);
 
 }
 .component-icon{
@@ -267,9 +267,9 @@ gap:26px;
     width:58px;
     height:58px;
 
-    background:#F2F8EC;
+    background:rgba(217,180,59,.12);
 
-    color:#78B428;
+    color:var(--accent);
 
     border-radius:16px;
 
@@ -280,14 +280,14 @@ gap:26px;
 }
 
 .component-card h3{
-    color:#10213A;
+    color:var(--text-dark);
     font-family:"Manrope",sans-serif;
     font-weight:700;
 }
 
 .component-card p{
 
-    color:#5B6472;
+    color:var(--text-gray);
 
     line-height:1.8;
 
@@ -319,7 +319,7 @@ VIEW BUTTON
 
     font-weight:600;
 
-    color:#78B428;
+    color:var(--accent);
 
     transition:.3s;
 
@@ -327,7 +327,7 @@ VIEW BUTTON
 
 .view-btn:hover{
 
-    color:#5c9620;
+    color:var(--primary);
 
 }
 
@@ -338,9 +338,10 @@ ACTIVE CARD
 
 .component-card.active{
 
-    border-color:#78B428;
+    border-color:var(--accent);
 
-    box-shadow:0 18px 45px rgba(120,180,40,.14);
+    box-shadow:
+    0 18px 45px rgba(217,180,59,.22);
 
 }
 
@@ -355,7 +356,7 @@ EXPANDED CONTENT
 
     padding-top:22px;
 
-    border-top:1px solid #E7ECE6;
+    border-top:1px solid rgba(26,14,12,.08);
 
     animation:expand .35s ease;
 
@@ -454,7 +455,7 @@ COMPONENT LIST
 
     left:0;
 
-    color:#78B428;
+    color:var(--accent);
 
     font-weight:700;
 
@@ -524,7 +525,7 @@ MATERIALS
 
     padding:90px 0;
 
-    background:#fff;
+    background:var(--surface);
 
 }
 
@@ -542,9 +543,9 @@ MATERIALS
 
 .material-card{
 
-    background:#fcfdfb;
+    background:var(--cream);
 
-    border:1px solid #e8ece6;
+    border:1px solid rgba(26,14,12,.08);
 
     border-radius:20px;
 
@@ -568,7 +569,7 @@ MATERIALS
 
     font-size:1.45rem;
 
-    color:#10213A;
+    color:var(--text-dark);
 
     margin-bottom:22px;
 
@@ -594,7 +595,7 @@ MATERIALS
 
     font-family:"Poppins",sans-serif;
 
-    color:#5B6472;
+    color:var(--text-gray);
 
     line-height:1.7;
 
@@ -608,7 +609,7 @@ MATERIALS
 
     left:0;
 
-    color:#78B428;
+    color:var(--accent);
 
     font-size:22px;
 
