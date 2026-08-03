@@ -1,26 +1,536 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/*==================================================
+ROOT VARIABLES
+==================================================*/
+
+:root{
+
+   /*==================================================
+BRAND COLORS
+==================================================*/
+
+/* Primary Brand */
+
+--primary: #1a0e0c;
+--primary-dark: #120806;
+
+/* Accent */
+
+--accent: #d9b43b;
+--accent-dark: #b99429;
+
+/* Supporting */
+
+--green: #6fa72e;
+--green-dark: #5c8f24;
+
+/* Backgrounds */
+
+--cream: #f7f6f1;
+--beige: #e9e6da;
+--surface: #ffffff;
+
+/* Text */
+
+--text-dark: #1c231d;
+--text-gray: #6b7268;
+--text-gray-light: #8a8f85;
+
+/* Legacy Compatibility */
+
+--maroon: var(--primary);
+--gold: var(--accent);
+--gold-dark: var(--accent-dark);
+--white: var(--surface);
+
+    /* Section */
+
+    --section-padding:110px 0;
+
+    /* Typography */
+
+    --section-title:2.8rem;
+
+    --section-text:1.05rem;
+
+    /* Radius */
+
+    --radius-sm:10px;
+    --radius-md:18px;
+    --radius-lg:24px;
+    --radius-xl:32px;
+
+    /* Shadows */
+
+    --shadow-sm:
+        0 8px 24px rgba(0,0,0,.06);
+
+    --shadow-md:
+        0 15px 40px rgba(0,0,0,.08);
+
+    --shadow-lg:
+        0 25px 60px rgba(0,0,0,.15);
+
+    /* Transition */
+
+    --transition:.35s ease;
+
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+/*==================================================
+RESET
+==================================================*/
+
+*{
+
+    margin:0;
+    padding:0;
+
+    box-sizing:border-box;
+
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html{
+
+    scroll-behavior:smooth;
+
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    color:var(--text-dark);
+
+    background:var(--cream);
+
+    line-height:1.6;
+
+    overflow-x:hidden;
+
+}
+
+img{
+
+    display:block;
+
+    max-width:100%;
+
+}
+
+a{
+
+    color:inherit;
+
+    text-decoration:none;
+
+}
+
+button{
+
+    font-family:inherit;
+
+}
+
+
+/*==================================================
+COMMON LAYOUT
+==================================================*/
+
+.container{
+
+    max-width:1180px;
+
+    margin:0 auto;
+
+    padding:0 40px;
+
+}
+
+.section{
+
+    padding:var(--section-padding);
+
+}
+
+
+/*==================================================
+COMMON TYPOGRAPHY
+==================================================*/
+
+.section-tag{
+
+    display:inline-block;
+
+    color:var(--accent);
+
+
+    font-size:.85rem;
+
+    font-weight:650;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+
+    margin-bottom:18px;
+
+}
+
+.section-title{
+
+    font-size:var(--section-title);
+
+    line-height:1.15;
+
+    font-weight:700;
+
+    color:var(--text-dark);
+
+    margin-bottom:22px;
+
+}
+
+.section-description{
+
+    max-width:700px;
+
+    color:var(--text-gray);
+
+    font-size:var(--section-text);
+
+    line-height:1.8;
+
+}
+
+.eyebrow{
+
+    display:inline-block;
+
+    color:var(--accent);
+
+    font-size:.85rem;
+
+    font-weight:650;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+
+}
+
+
+/*==================================================
+BUTTONS
+==================================================*/
+
+.btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    padding:14px 30px;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:.9rem;
+
+    font-weight:600;
+
+    transition:var(--transition);
+
+}
+
+.btn-green{
+    background:var(--primary);
+    color:#fff;
+}
+
+.btn-green:hover{
+    background:var(--accent);
+    color:var(--primary);
+    box-shadow:
+        0 12px 30px rgba(217,180,59,.35);
+}
+
+
+.btn-outline-light{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    padding:14px 30px;
+
+    border-radius:50px;
+
+    border:1px solid rgba(255,255,255,.18);
+
+    color:#fff;
+
+    transition:var(--transition);
+
+}
+
+.btn-outline-light:hover{
+    background:var(--accent);
+    border-color:var(--accent);
+    color:var(--primary);
+}
+
+.btn-text{
+
+    position:relative;
+
+    font-weight:600;
+
+    padding-bottom:3px;
+
+}
+
+.btn-text::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    bottom:0;
+
+    width:0;
+    height:2px;
+
+    background:var(--accent);
+
+
+    transition:width .3s ease;
+
+}
+
+.btn-text:hover::after{
+
+    width:100%;
+
+}
+
+
+/*==================================================
+COMMON CARDS
+==================================================*/
+
+.card{
+
+    background:var(--surface);
+
+
+    border-radius:var(--radius-lg);
+
+    box-shadow:var(--shadow-sm);
+
+    transition:var(--transition);
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+
+/*==================================================
+COMMON ANIMATIONS
+==================================================*/
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(35px);
+
+    transition:
+        opacity .8s ease,
+        transform .8s ease;
+
+}
+
+.reveal.in{
+
+    opacity:1;
+
+    transform:none;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:none;
+
+    }
+
+}
+
+@keyframes fadeLeft{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:none;
+
+    }
+
+}
+
+@keyframes fadeRight{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:none;
+
+    }
+
+}
+
+@keyframes heroZoom{
+
+    from{
+
+        background-size:100%;
+
+    }
+
+    to{
+
+        background-size:108%;
+
+    }
+
+}
+
+
+/*==================================================
+SCROLLBAR
+==================================================*/
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--accent);
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#f5f5f5;
+
+}
+
+
+/*==================================================
+RESPONSIVE
+==================================================*/
+
+@media(max-width:992px){
+
+.container{
+
+    padding:0 28px;
+
+}
+
+.section{
+
+    padding:90px 0;
+
+}
+
+.section-title{
+
+    font-size:2.25rem;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.container{
+
+    padding:0 20px;
+
+}
+
+.section{
+
+    padding:70px 0;
+
+}
+
+.section-title{
+
+    font-size:2rem;
+
+}
+
+.section-description{
+
+    font-size:1rem;
+
+}
+
 }
