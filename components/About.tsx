@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import Reveal from "./Reveal";
 
 
 export default function About() {
@@ -7,6 +8,7 @@ export default function About() {
     <section className="about" id="about">
 
       <div className="container">
+<Reveal direction="left">
 
         <div className="about-images">
 
@@ -41,19 +43,20 @@ export default function About() {
 
     </div>
 
-</div>
+</div></Reveal>
+<Reveal direction="right">
 
         <div className="about-content">
 
-          <span className="eyebrow">
+          <span className="section-tag">
             ABOUT AFFINITY INTERNATIONAL
           </span>
 
-          <h2>
+          <h2 className="section-title">
             Your Trusted Engineering Sourcing & Manufacturing Partner
           </h2>
 
-          <p>
+          <p className="section-description">
             Rather than operating as a traditional manufacturer, Affinity
             International works with a trusted network of specialized
             manufacturers across India. We manage supplier selection,
@@ -63,13 +66,14 @@ export default function About() {
             precision engineering components.
           </p>
 
-
-          <Link href="/about" className="btn btn-green">
-            Discover Affinity
-          </Link>
-
+<Reveal>
+          <div className="about-btn">
+              <Link href="/about" className="btn btn-green">
+                  Discover Affinity
+              </Link>
+          </div></Reveal>
         </div>
-
+</Reveal>
       </div>
 
     </section>

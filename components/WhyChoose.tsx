@@ -8,6 +8,7 @@ import {
   Globe2,
   Clock3,
 } from "lucide-react";
+import Reveal from "./Reveal";
 
 const reasons = [
   {
@@ -46,6 +47,7 @@ export default function WhyChoose() {
   return (
     <section className="whychoose" id="whychoose">
       <div className="container">
+<Reveal>
 
         <div className="why-header">
 
@@ -59,17 +61,17 @@ export default function WhyChoose() {
 
 
         </div>
-
+</Reveal>
         <div className="why-grid">
 
           {reasons.map((item, index) => (
-
+<Reveal
+    key={item.title}
+    delay={index * 0.1}
+>
             <div
               className="why-card"
               key={item.title}
-              style={{
-                animationDelay: `${index * 0.1}s`,
-              }}
             >
 
               <div className="why-icon">
@@ -83,7 +85,7 @@ export default function WhyChoose() {
               <p className="section-description why-description">{item.desc}</p>
 
             </div>
-
+</Reveal>
           ))}
 
         </div>

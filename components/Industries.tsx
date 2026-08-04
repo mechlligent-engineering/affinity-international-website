@@ -1,5 +1,7 @@
 "use client";
 
+import Reveal from "./Reveal";
+
 const capabilities = [
   "Agricultural Machinery Components",
   "OEM Manufacturing",
@@ -24,7 +26,7 @@ export default function Industries() {
       <div className="industries-overlay"></div>
 
       <div className="container">
-
+<Reveal>
         <span className="section-tag">
           INDUSTRIES & CAPABILITIES
         </span>
@@ -40,11 +42,14 @@ export default function Industries() {
           Affinity International delivers complete engineering sourcing
           solutions through one trusted manufacturing network.
         </p>
-
+</Reveal>
         <div className="capability-grid">
 
-          {capabilities.map((item) => (
-
+          {capabilities.map((item, index) => (
+<Reveal
+    key={item}
+    delay={index * 0.05}
+>
             <div className="capability-pill" key={item}>
 
               <span className="icon">
@@ -54,15 +59,15 @@ export default function Industries() {
               <span>{item}</span>
 
             </div>
-
+</Reveal>
           ))}
 
         </div>
-
+<Reveal>
         <a href="/products" className="btn btn-green capability-btn">
           Explore Capabilities →
         </a>
-
+</Reveal>
       </div>
     </section>
   );

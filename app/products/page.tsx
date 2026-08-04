@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-
+import Reveal from "@/components/Reveal";
 import "./products.css";
 
 import Navbar from "@/components/Navbar";
@@ -38,19 +38,21 @@ export default function ProductsPage() {
 
             {/* HERO */}
 
-            <section className="products-hero">
+            <section className="page-hero products-hero">
 
-                <div className="products-hero-overlay">
+                <div className="page-hero-overlay">
 
-                    <div className="products-container">
+                    <div className="container">
+                    <Reveal>
+                    <div className="page-hero-content">
 
-                        <span className="products-eyebrow">
+                        <span className="section-tag">
 
                             PRODUCT PORTFOLIO
 
                         </span>
 
-                        <h1>
+                        <h1 className="page-hero-title">
 
                             Products We Source
                             <br />
@@ -58,7 +60,7 @@ export default function ProductsPage() {
 
                         </h1>
 
-                        <p>
+                        <p className="page-hero-description">
 
                             Explore our diverse portfolio of engineering
                             components manufactured through India's trusted
@@ -68,7 +70,8 @@ export default function ProductsPage() {
 
                         </p>
 
-                    
+                    </div>
+                    </Reveal>
 
                     </div>
 
@@ -81,9 +84,10 @@ export default function ProductsPage() {
 
             <section className="products-intro">
 
-                <div className="products-container">
+                <div className="container">
 
                     <div className="products-intro-grid">
+                        <Reveal direction="left">
 
                         <div className="products-intro-image">
 
@@ -93,6 +97,8 @@ export default function ProductsPage() {
                             />
 
                         </div>
+                        </Reveal>
+                        <Reveal direction="right">
 
                         <div className="products-intro-content">
 
@@ -102,7 +108,7 @@ export default function ProductsPage() {
 
                             </span>
 
-                            <h2>
+                            <h2 className="section-title">
 
                                 Engineering Components
                                 <br />
@@ -110,7 +116,7 @@ export default function ProductsPage() {
 
                             </h2>
 
-                            <p>
+                            <p className="section-description">
 
                                 Affinity International supplies a wide variety
                                 of precision-engineered components through a
@@ -124,6 +130,7 @@ export default function ProductsPage() {
                             </p>
 
                         </div>
+                        </Reveal>
 
                     </div>
 
@@ -136,9 +143,10 @@ export default function ProductsPage() {
 
             <section className="product-category-section" id="portfolio">
 
-                <div className="products-container">
+                <div className="container">
+                    <Reveal>
 
-                    <div className="section-heading">
+                    <div className="section-header">
 
                         <span className="section-tag">
 
@@ -146,13 +154,13 @@ export default function ProductsPage() {
 
                         </span>
 
-                        <h2>
+                        <h2 className="section-title">
 
                             Explore Our Product Portfolio
 
                         </h2>
 
-                        <p>
+                        <p className="section-description">
 
                             Browse the engineering products and industrial
                             components we regularly source and manufacture
@@ -161,7 +169,9 @@ export default function ProductsPage() {
                         </p>
 
                     </div>
+                    </Reveal>
 
+                    <Reveal delay={0.2}>
 
                     <div className="category-filter">
 
@@ -206,6 +216,7 @@ export default function ProductsPage() {
                     ))}
 
                     </div>
+                    </Reveal>
 
                 </div>
 
@@ -216,17 +227,22 @@ export default function ProductsPage() {
 
 <section className="products-grid-section">
 
-<div className="products-container">
+<div className="container">
 
 <div className="products-grid">
 
-{filteredProducts.map((product)=>(
+{filteredProducts.map((product, index) => (
+
+<Reveal
+    key={product.id}
+    delay={index * 0.08}
+>
 
 <div
 
 key={product.id}
 
-className="product-card"
+className="product-card primary-card"
 
 onClick={()=>{
 
@@ -260,13 +276,13 @@ alt={product.title}
 
 <div className="product-content">
 
-<h3>
+<h3 className="card-title">
 
 {product.title}
 
 </h3>
 
-<p>
+<p className="card-text">
 
 {product.short}
 
@@ -291,6 +307,7 @@ View Details →
 </div>
 
 </div>
+</Reveal>
 
 ))}
 
@@ -310,19 +327,21 @@ id="product-details"
 
 >
 
-<div className="products-container">
+<div className="container">
 
 <div className="product-details-grid">
 
     {/* LEFT */}
+    <Reveal direction="left">
     <div className="details-image">
         <img
             src={selectedProduct.image}
             alt={selectedProduct.title}
         />
     </div>
-
+</Reveal>
     {/* RIGHT */}
+    <Reveal direction="right">
     <div className="details-content">
 
         <span className="section-tag">
@@ -392,7 +411,7 @@ id="product-details"
         </div>
 
     </div>
-
+</Reveal>
 </div>
 
 
@@ -403,7 +422,8 @@ id="product-details"
 
 <section className="custom-product">
 
-    <div className="products-container">
+    <div className="container">
+        <Reveal>
 
         <div className="custom-product-card">
 
@@ -413,11 +433,11 @@ id="product-details"
                     CUSTOM MANUFACTURING
                 </span>
 
-                <h2>
+                <h2 className="section-title">
                     Can't Find Your Product?
                 </h2>
 
-                <p>
+                <p className="section-description">
                     We manufacture products according to customer drawings,
                     samples and specifications. Our experienced engineering
                     team develops precision-engineered components tailored to
@@ -431,14 +451,14 @@ id="product-details"
 
                 <a
                     href="/contact"
-                    className="btn-primary"
+                    className="btn btn-green"
                 >
                     Request a Quote
                 </a>
 
                 <a
                     href="/contact"
-                    className="btn-secondary"
+                    className="btn btn-outline-light"
                 >
                     Talk to Our Team
                 </a>
@@ -446,7 +466,7 @@ id="product-details"
             </div>
 
         </div>
-
+</Reveal>
     </div>
 
 </section>

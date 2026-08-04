@@ -9,6 +9,11 @@ ROOT VARIABLES
    /*==================================================
 BRAND COLORS
 ==================================================*/
+--accent-glow:
+rgba(217,180,59,.15);
+
+--accent-shadow:
+rgba(217,180,59,.6);
 
 /* Primary Brand */
 
@@ -20,10 +25,6 @@ BRAND COLORS
 --accent: #d9b43b;
 --accent-dark: #b99429;
 
-/* Supporting */
-
---green: #6fa72e;
---green-dark: #5c8f24;
 
 /* Backgrounds */
 
@@ -44,13 +45,30 @@ BRAND COLORS
 --gold-dark: var(--accent-dark);
 --white: var(--surface);
 
+--container-width:1200px;
+
+--section-gap:60px;
+
+--card-padding:32px;
+
+--icon-size:58px;
+
+--accent-soft:#f8f2dc;
+
     /* Section */
 
     --section-padding:110px 0;
 
     /* Typography */
+    /*==================================================
+    TYPOGRAPHY
+    ==================================================*/
 
-    --section-title:2.8rem;
+    --font-heading: "Garamond", serif;
+
+    --font-body: "Verdana", sans-serif;
+
+    --section-title:2.5rem;
 
     --section-text:1.05rem;
 
@@ -74,7 +92,7 @@ BRAND COLORS
 
     /* Transition */
 
-    --transition:.35s ease;
+    --transition:all .35s ease;
 
 }
 
@@ -100,7 +118,7 @@ html{
 
 body{
 
-    font-family:'Poppins',sans-serif;
+    font-family:var(--font-body);
 
     color:var(--text-dark);
 
@@ -141,7 +159,7 @@ COMMON LAYOUT
 
 .container{
 
-    max-width:1180px;
+    max-width:var(--container-width);
 
     margin:0 auto;
 
@@ -166,8 +184,8 @@ COMMON TYPOGRAPHY
 
     color:var(--accent);
 
-
-    font-size:.85rem;
+    font-family:var(--font-body);
+    font-size:1rem;
 
     font-weight:650;
 
@@ -182,10 +200,11 @@ COMMON TYPOGRAPHY
 .section-title{
 
     font-size:var(--section-title);
+    font-family:var(--font-heading);
 
     line-height:1.15;
 
-    font-weight:700;
+    font-weight:660;
 
     color:var(--text-dark);
 
@@ -202,12 +221,14 @@ COMMON TYPOGRAPHY
     font-size:var(--section-text);
 
     line-height:1.8;
+    font-family:var(--font-body);
 
 }
 
 .eyebrow{
 
     display:inline-block;
+    font-family:var(--font-body);
 
     color:var(--accent);
 
@@ -254,7 +275,7 @@ BUTTONS
 
 .btn-green{
     background:var(--primary);
-    color:#fff;
+    color:var(--surface);
 }
 
 .btn-green:hover{
@@ -281,7 +302,7 @@ BUTTONS
 
     border:1px solid rgba(255,255,255,.18);
 
-    color:#fff;
+    color:var(--surface);
 
     transition:var(--transition);
 
@@ -358,16 +379,19 @@ COMMON CARDS
 /*==================================================
 COMMON ANIMATIONS
 ==================================================*/
+/*==================================================
+SCROLL REVEAL
+==================================================*/
 
 .reveal{
 
     opacity:0;
 
-    transform:translateY(35px);
+    transform:translateY(60px);
 
     transition:
-        opacity .8s ease,
-        transform .8s ease;
+        opacity .9s ease,
+        transform .9s ease;
 
 }
 
@@ -375,10 +399,102 @@ COMMON ANIMATIONS
 
     opacity:1;
 
+    transform:translateY(0);
+
+}
+
+.reveal-left{
+
+    opacity:0;
+
+    transform:translateX(-60px);
+
+    transition:
+
+        opacity .9s ease,
+
+        transform .9s ease;
+
+}
+
+.reveal-left.in{
+
+    opacity:1;
+
     transform:none;
 
 }
 
+
+
+.reveal-right{
+
+    opacity:0;
+
+    transform:translateX(60px);
+
+    transition:
+
+        opacity .9s ease,
+
+        transform .9s ease;
+
+}
+
+.reveal-right.in{
+
+    opacity:1;
+
+    transform:none;
+
+}
+
+
+
+.reveal-scale{
+
+    opacity:0;
+
+    transform:scale(.92);
+
+    transition:
+
+        opacity .8s ease,
+
+        transform .8s ease;
+
+}
+
+.reveal-scale.in{
+
+    opacity:1;
+
+    transform:scale(1);
+
+}
+.reveal-delay-1{
+
+    transition-delay:.1s;
+
+}
+
+.reveal-delay-2{
+
+    transition-delay:.2s;
+
+}
+
+.reveal-delay-3{
+
+    transition-delay:.3s;
+
+}
+
+.reveal-delay-4{
+
+    transition-delay:.4s;
+
+}
 @keyframes fadeUp{
 
     from{
@@ -502,7 +618,6 @@ RESPONSIVE
 .section-title{
 
     font-size:2.25rem;
-
 }
 
 }
@@ -532,5 +647,181 @@ RESPONSIVE
     font-size:1rem;
 
 }
+
+}
+
+
+/*==================================================
+COMMON PAGE HERO
+==================================================*/
+
+.page-hero{
+
+    position:relative;
+
+    height:45vh;
+    min-height:360px;
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+}
+.page-hero .container{
+
+    position:relative;
+
+    z-index:2;
+
+}
+.page-hero-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+        rgba(26,14,12,.72),
+        rgba(26,14,12,.72)
+    );
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.page-hero-content{
+
+    max-width:1200px;
+
+}
+
+.page-hero-title{
+
+    font-family:var(--font-heading);
+
+    font-size:3rem;
+
+    font-weight:700;
+
+    line-height:1.15;
+
+    color:var(--surface);
+
+    margin-bottom:24px;
+
+}
+.page-hero-description{
+
+    max-width:720px;
+
+    font-size:1.05rem;
+
+    line-height:1.8;
+
+    color:#d7ded8;
+
+}
+
+.page-hero-overlay .container{
+
+    width:100%;
+}
+/*==================================================
+COMMON SECTION HEADER
+==================================================*/
+
+.section-header{
+
+    text-align:center;
+
+    max-width:760px;
+
+    margin:0 auto var(--section-gap);
+
+}
+
+.section-header .section-tag{
+
+    margin-bottom:18px;
+
+}
+
+.section-header h2{
+
+    font-family:var(--font-heading);
+
+    font-size:var(--section-title);
+
+    line-height:1.2;
+
+    color:var(--text-dark);
+
+    margin-bottom:22px;
+
+}
+
+.section-header p{
+
+    font-family:var(--font-body);
+
+    font-size:var(--section-text);
+
+    color:var(--text-gray);
+
+    line-height:1.8;
+
+    margin:0 auto;
+
+    max-width:720px;
+
+}
+
+/*==================================================
+COMMON CARD
+==================================================*/
+
+.primary-card{
+
+    background:var(--surface);
+
+    border:1px solid var(--beige);
+
+    border-radius:var(--radius-lg);
+
+    box-shadow:var(--shadow-sm);
+
+    transition:var(--transition);
+
+}
+
+.primary-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+.card-title{
+
+    font-family:var(--font-heading);
+
+    font-size:1.4rem;
+
+    color:var(--text-dark);
+
+    margin-bottom:16px;
+
+}
+
+.card-text{
+
+    font-family:var(--font-body);
+
+    color:var(--text-gray);
+
+    line-height:1.8;
 
 }

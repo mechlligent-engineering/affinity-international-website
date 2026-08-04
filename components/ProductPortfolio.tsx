@@ -1,5 +1,7 @@
 "use client";
 
+import Reveal from "./Reveal";
+
 
 const products = [
   {
@@ -45,7 +47,7 @@ export default function ProductPortfolio() {
       <div className="container">
 
         <div className="product-top">
-
+<Reveal>
           <div className="product-heading">
 
             <span className="section-tag">
@@ -64,11 +66,17 @@ export default function ProductPortfolio() {
               quality requirements.
             </p>
 
-            <a href="/products" className="portfolio-btn">
-              Explore Complete Portfolio →
-            </a>
+<div className="portfolio-btn-wrap">
+
+    <a href="/products" className="btn btn-green">
+        Explore Complete Portfolio
+    </a>
+
+</div>
 
           </div>
+</Reveal>
+<Reveal delay={0.2}>
 
           <div className="product-card featured-card">
 
@@ -88,12 +96,16 @@ export default function ProductPortfolio() {
             </div>
 
           </div>
-
+</Reveal>
         </div>
 
         <div className="product-grid">
 
-          {others.map((item) => (
+          {others.map((item, index) => (
+          <Reveal
+              key={item.title}
+              delay={0.3 + index * 0.1}
+          >
 
             <div
               className="product-card"
@@ -117,6 +129,7 @@ export default function ProductPortfolio() {
 
             </div>
 
+</Reveal>
           ))}
 
         </div>

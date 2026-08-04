@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import Reveal from "./Reveal";
 
 interface Service {
   title: string;
@@ -67,8 +68,9 @@ export default function Services() {
 
   return (
     <section className="services" id="services">
-      <div className="container">
 
+      <div className="container">
+      <Reveal>
     <span className="section-tag">OUR SERVICES</span>
 
         <h2 className="section-title services-title">
@@ -80,12 +82,13 @@ export default function Services() {
           delivery through reliable engineering, manufacturing,
           quality assurance and logistics expertise.
         </p>
-
+</Reveal>
         <div
           className="services-slider"
           onMouseLeave={() => setActive(null)}
         >
           {services.map((service, index) => (
+            
             <div
               key={service.title}
               className={`service-panel ${

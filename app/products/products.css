@@ -3,50 +3,22 @@ PRODUCTS HERO
 ==================================================*/
 
 .products-hero{
-    min-height:450px;
-    display:flex;
-    align-items:center;
+
     background:
-    linear-gradient(rgba(122,23,29,.82),rgba(36,26,27,.82)),
-    url("/images/products/products-hero.jpg");
+        url("/images/products/products-hero.jpg");
+
     background-size:cover;
     background-position:center;
 }
 
-.products-container{
-    max-width:1380px;
-    margin:auto;
-    padding:0 40px;
-}
-
-.products-eyebrow{
-    display:inline-block;
-    color:var(--accent);
-    text-transform:uppercase;
-    letter-spacing:3px;
-    font-weight:700;
-    margin-bottom:18px;
-}
-
-.products-hero h1{
-    color:#fff;
-    font-size:3.4rem;
-    line-height:1.1;
-    margin-bottom:24px;
-}
-
-.products-hero p{
-    max-width:760px;
-    color:#efe7df;
-    line-height:1.9;
-    font-size:1.05rem;
-    margin-bottom:40px;
-}
-
 .products-hero-buttons{
+
     display:flex;
+
     gap:18px;
+
     flex-wrap:wrap;
+
 }
 
 /*==================================================
@@ -55,7 +27,7 @@ INTRO
 
 .products-intro{
     padding:110px 0;
-    background:#fff;
+    background:var(--surface);
 }
 
 .products-intro-grid{
@@ -75,18 +47,9 @@ INTRO
     max-width:520px;
 }
 
-.products-intro-content h2{
-    color:var(--brand-maroon);
-    font-size:2.8rem;
-    margin:22px 0;
-    line-height:1.2;
-}
 
-.products-intro-content p{
-    color:var(--text-secondary);
-    line-height:2;
-    font-size:1.05rem;
-}
+
+
 
 /*==================================================
 CATEGORY
@@ -97,23 +60,6 @@ CATEGORY
     background:#F8F5F0;
 }
 
-.section-heading{
-    text-align:center;
-    margin-bottom:55px;
-}
-
-.section-heading h2{
-    color:var(--brand-maroon);
-    font-size:2.3rem;
-    margin:18px 0;
-}
-
-.section-heading p{
-    max-width:760px;
-    margin:auto;
-    color:var(--text-secondary);
-    line-height:1.8;
-}
 
 .category-filter{
     display:flex;
@@ -125,7 +71,7 @@ CATEGORY
 .category-filter button{
     padding:14px 26px;
     border-radius:40px;
-    background:#fff;
+    background:var(--surface);
 
     border:1px solid hsl(25, 26%, 87%);
     color:var(--brand-maroon);
@@ -153,7 +99,7 @@ GRID
 
 .products-grid-section{
     padding:30px 0;
-    background:#fff;
+    background:var(--surface);
 }
 
 .products-grid{
@@ -202,12 +148,7 @@ GRID
     font-size:1.35rem;
 }
 
-.product-content p{
-    color:var(--text-secondary);
-    line-height:1.8;
-    margin-bottom:20px;
-    min-height:40px;
-}
+
 
 .product-tags{
     margin-bottom:20px;
@@ -261,21 +202,6 @@ grid-template-columns:repeat(2,1fr);
 
 }
 
-@media(max-width:700px){
-
-.products-grid{
-grid-template-columns:1fr;
-}
-
-.products-hero h1{
-font-size:2.5rem;
-}
-
-.products-container{
-padding:0 20px;
-}
-
-}
 /*==================================================
 PRODUCT DETAILS
 ==================================================*/
@@ -322,13 +248,7 @@ RIGHT CONTENT
     margin-bottom:16px;
 }
 
-.details-content h2{
-    font-size:2.8rem;
-    font-weight:700;
-    line-height:1.15;
-    color:var(--primary);
-    margin-bottom:24px;
-}
+
 
 .details-description{
     font-size:1.05rem;
@@ -364,7 +284,7 @@ FEATURES
     align-items:center;
     gap:8px;
     padding:12px 20px;
-    background:#fff;
+    background:var(--surface);
     border:1px solid rgba(217,180,59,.30);
     border-radius:40px;
     color:var(--primary);
@@ -697,7 +617,7 @@ RIGHT BUTTONS
 
 .custom-right .btn-secondary:hover{
 
-    background:#fff;
+    background:var(--surface);
 
     color:var(--brand-maroon);
 

@@ -1,5 +1,5 @@
 import "./about.css";
-import { motion } from "framer-motion";
+import Reveal from "@/components/Reveal";
 import {
   FileText,
   ClipboardCheck,
@@ -110,32 +110,39 @@ export default function AboutPage() {
       <section className="about-hero">
         <div className="about-hero-overlay">
           <div className="about-container">
+            <Reveal>
 
             <span className="about-eyebrow">
               ABOUT AFFINITY INTERNATIONAL
             </span>
+            </Reveal>
+            <Reveal delay={0.2}>
 
             <h1>
               Engineering Excellence.
               <br />
               Global Manufacturing Partnerships.
             </h1>
+            </Reveal>
+            <Reveal delay={0.4}>
 
             <p>
               Connecting global buyers with trusted Indian manufacturers
               through engineering sourcing, contract manufacturing
               coordination, quality assurance, and export solutions.
             </p>
+            </Reveal>
 
           </div>
         </div>
       </section>
 
       {/* ================= COMPANY OVERVIEW ================= */}
-
+<Reveal>
 <section className="about-company">
 
   <div className="about-container about-company-grid">
+    <Reveal direction="left">
 
     <div className="about-company-image">
 
@@ -145,6 +152,8 @@ export default function AboutPage() {
       />
 
     </div>
+    </Reveal>
+    <Reveal direction="right">
 
     <div className="about-company-content">
 
@@ -152,7 +161,7 @@ export default function AboutPage() {
         WHO WE ARE
       </span>
 
-      <h2>
+      <h2 className="section-title">
         Your Trusted Engineering
         Sourcing Partner
       </h2>
@@ -180,25 +189,26 @@ export default function AboutPage() {
       </div>
 
     </div>
+    </Reveal>
 
   </div>
 
 </section>
 
-
+</Reveal>
 {/* ================= OUR FOUNDATION ================= */}
 
 <section className="about-mvv">
 
     <div className="about-container">
 
-        <div className="about-section-heading">
+        <div className="section-header">
 
             <span className="about-eyebrow">
                 OUR FOUNDATION
             </span>
 
-            <h2>
+            <h2 className="section-title">
                 Driven by Purpose & Guided by Values
             </h2>
 
@@ -207,16 +217,17 @@ export default function AboutPage() {
         <div className="about-mvv-grid">
 
             {/* Mission */}
+            <Reveal delay={0.1}>
 
-            <div className="about-mvv-card">
+            <div className="about-mvv-card primary-card">
 
                 <div className="about-card-icon">
                     🎯
                 </div>
 
-                <h3>Mission</h3>
+                <h3 className="card-title">Mission</h3>
 
-                <p>
+                <p className="card-text">
                     To provide reliable engineering sourcing, contract
                     manufacturing coordination, and export solutions by
                     connecting global customers with trusted manufacturing
@@ -225,18 +236,20 @@ export default function AboutPage() {
                 </p>
 
             </div>
+            </Reveal>
 
             {/* Vision */}
+            <Reveal delay={0.2}>
 
-            <div className="about-mvv-card">
+            <div className="about-mvv-card primary-card">
 
                 <div className="about-card-icon">
                     🌍
                 </div>
 
-                <h3>Vision</h3>
+                <h3 className="card-title">Vision</h3>
 
-                <p>
+                <p className="card-text">
                     To become a trusted global engineering sourcing and
                     export partner recognized for simplifying international
                     manufacturing through dependable partnerships,
@@ -244,16 +257,18 @@ export default function AboutPage() {
                 </p>
 
             </div>
+            </Reveal>
 
             {/* Values */}
+            <Reveal delay={0.3}>
 
-            <div className="about-mvv-card">
+            <div className="about-mvv-card primary-card">
 
                 <div className="about-card-icon">
                     ⭐
                 </div>
 
-                <h3>Core Values</h3>
+                <h3 className="card-title">Core Values</h3>
 
                 <ul>
 
@@ -268,6 +283,7 @@ export default function AboutPage() {
                 </ul>
 
             </div>
+            </Reveal>
 
         </div>
 
@@ -280,13 +296,13 @@ export default function AboutPage() {
 
   <div className="about-container">
 
-    <div className="about-section-heading">
+    <div className="section-header">
 
       <span className="about-eyebrow">
         OUR PROCESS
       </span>
 
-      <h2>
+      <h2 className="section-title">
         From Customer Requirements to Global Delivery
       </h2>
 
@@ -300,21 +316,26 @@ export default function AboutPage() {
     <div className="timeline">
 
       {processSteps.map((step, index) => (
+        
 
         <div
           key={step.no}
           className={`timeline-item ${index % 2 === 0 ? "left" : "right"}`}
         >
 
-          <div className="timeline-card">
+          <div className="timeline-card primary-card">
 
             <div className="timeline-icon">
               {step.icon}
             </div>
 
-            <h3>{step.title}</h3>
+            <h3 className="card-title">
+                {step.title}
+            </h3>
 
-            <p>{step.desc}</p>
+            <p className="card-text">
+                {step.desc}
+            </p>
 
           </div>
 
@@ -346,13 +367,13 @@ export default function AboutPage() {
 
   <div className="about-container">
 
-    <div className="about-section-heading">
+    <div className="section-header">
 
       <span className="about-eyebrow">
         GLOBAL PRESENCE
       </span>
 
-      <h2>
+      <h2 className="section-title">
         Connecting Global Buyers with Trusted Indian Manufacturing
       </h2>
 
@@ -367,6 +388,7 @@ export default function AboutPage() {
     <div className="global-grid">
 
       {/* Left */}
+      <Reveal direction="left">
 
       <div className="global-map">
 
@@ -382,48 +404,57 @@ export default function AboutPage() {
         <span className="dot dot5"></span>
 
       </div>
+      </Reveal>
 
       {/* Right */}
-
+      <Reveal direction="right" delay={0.1}>
       <div className="global-content">
 
-        <div className="global-card">
+        <div className="global-card primary-card">
 
-          <h3>Engineering Sourcing</h3>
+          <h3 className="card-title">
+          Engineering Sourcing
+          </h3>
 
-          <p>
+          <p className="card-text">
             Reliable supplier identification and engineering support
             tailored to customer requirements.
           </p>
 
         </div>
 
-        <div className="global-card">
+        <div className="global-card primary-card">
 
-          <h3>Contract Manufacturing</h3>
+          <h3 className="card-title">
+            Contract Manufacturing
+          </h3>
 
-          <p>
+          <p className="card-text">
             Coordinating trusted manufacturing partners with complete
             production oversight.
           </p>
 
         </div>
 
-        <div className="global-card">
+        <div className="global-card primary-card">
 
-          <h3>Quality Assurance</h3>
+          <h3 className="card-title">
+            Quality Assurance
+          </h3>
 
-          <p>
+          <p className="card-text">
             Inspection, verification and compliance before every shipment.
           </p>
 
         </div>
 
-        <div className="global-card">
+        <div className="global-card primary-card">
 
-          <h3>Worldwide Delivery</h3>
+          <h3 className="card-title">
+            Worldwide Delivery
+          </h3>
 
-          <p>
+          <p className="card-text">
             Export documentation and international logistics managed
             from India to global customers.
           </p>
@@ -431,6 +462,7 @@ export default function AboutPage() {
         </div>
 
       </div>
+      </Reveal>
 
     </div>
 

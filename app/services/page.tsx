@@ -1,7 +1,7 @@
 "use client";
 
 import "./services.css";
-
+import Reveal from "@/components/Reveal";
 import {
     FaCogs,
     FaIndustry,
@@ -102,55 +102,43 @@ export default function ServicesPage() {
       <Navbar />
 
       {/* ================= HERO ================= */}
+<Reveal>
+<section className="page-hero services-hero">
+    <div className="page-hero-overlay">
 
-<section className="services-hero">
+        <div className="container">
+            <div className="page-hero-content">
 
-    <div className="services-hero-overlay">
-
-        <div className="services-container">
-
-            <span className="services-eyebrow">
+            <span className="section-tag">
                 ENGINEERING & MANUFACTURING
             </span>
 
-            <h1>
+            <h1 className="page-hero-title">
                 Engineering & Manufacturing
                 <br />
                 Services
             </h1>
 
-            <p>
+           <p className="page-hero-description">
                 From engineering sourcing and supplier selection to
                 manufacturing, quality assurance and worldwide delivery,
                 Affinity International manages every stage of your
                 manufacturing journey with precision, reliability and
                 complete transparency.
             </p>
-
-            <div className="services-hero-buttons">
-
-                <a href="/contact" className="btn-primary">
-                    Request a Quote
-                </a>
-
-                <a href="#process" className="btn-secondary">
-                    Explore Our Process
-                </a>
-
-            </div>
-
+</div>
         </div>
 
     </div>
 
 </section>
-
+</Reveal>
 
 {/* ================= WHY AFFINITY ================= */}
 
 <section className="before-production">
 
-    <div className="services-container">
+    <div className="container">
 
         <div className="before-grid">
 
@@ -162,14 +150,18 @@ export default function ServicesPage() {
                 />
 
             </div>
-
+            <Reveal>
             <div className="before-content">
 
                 <span className="section-tag">
                     WHY AFFINITY
                 </span>
 
-                <p>
+                <h2 className="section-title">
+                    Why Companies Choose Affinity
+                </h2>
+
+                <p className="section-description">
                     Every successful manufacturing project begins with the
                     right partner. At Affinity International, we combine
                     engineering expertise, a trusted manufacturing network,
@@ -178,6 +170,7 @@ export default function ServicesPage() {
                 </p>
 
             </div>
+            </Reveal>
 
         </div>
 
@@ -191,12 +184,12 @@ export default function ServicesPage() {
 
 <section className="concerns-section">
 
-    <div className="services-container">
+    <div className="container">
 
         <div className="concerns-grid">
 
             {/* ================= LEFT SIDE ================= */}
-
+<Reveal>
             <div className="concerns-content">
 
                 <div className="concerns-heading">
@@ -205,13 +198,13 @@ export default function ServicesPage() {
                         YOUR CONCERNS, OUR SOLUTIONS
                     </span>
 
-                    <h2>
+                    <h2 className="section-title">
                         Worried About
                         <br />
                         Manufacturing in India?
                     </h2>
 
-                    <p>
+                    <p className="section-description">
                         Finding the right supplier and managing production from
                         another country can bring uncertainty. Affinity helps make
                         the process clear, reliable, and easier to manage.
@@ -223,7 +216,7 @@ export default function ServicesPage() {
                 {/* 2 × 2 CONCERN GRID */}
 
                 <div className="concerns-list">
-
+                    <Reveal delay={0.1}>
                     <div className="concern-item">
 
                         <div className="concern-icon">
@@ -243,8 +236,8 @@ export default function ServicesPage() {
                         </div>
 
                     </div>
-
-
+</Reveal>
+<Reveal delay={0.2}>
                     <div className="concern-item">
 
                         <div className="concern-icon">
@@ -264,8 +257,8 @@ export default function ServicesPage() {
                         </div>
 
                     </div>
-
-
+</Reveal>
+<Reveal delay={0.3}>
                     <div className="concern-item">
 
                         <div className="concern-icon">
@@ -285,8 +278,8 @@ export default function ServicesPage() {
                         </div>
 
                     </div>
-
-
+</Reveal>
+<Reveal delay={0.4}>
                     <div className="concern-item">
 
                         <div className="concern-icon">
@@ -306,13 +299,14 @@ export default function ServicesPage() {
                         </div>
 
                     </div>
-
+</Reveal>
                 </div>
 
             </div>
-
+</Reveal>
 
             {/* ================= RIGHT SIDE ================= */}
+<Reveal delay={0.3}>
 
             <div className="concerns-visual">
 
@@ -321,14 +315,9 @@ export default function ServicesPage() {
                     alt="Manufacturing journey from product requirements to global delivery"
                 />
 
-                <div className="visual-caption">
-
-                    <span className="caption-line"></span>
-
-                </div>
 
             </div>
-
+</Reveal>
         </div>
 
     </div>
@@ -343,7 +332,7 @@ export default function ServicesPage() {
     {/* Optional background artwork */}
     <div className="services-bg-image"></div>
 
-    <div className="services-container">
+    <div className="container">
 
         <div className="services-orbit">
 
@@ -353,14 +342,14 @@ export default function ServicesPage() {
 
 
             {/* ================= CENTER CONTENT ================= */}
-
+<Reveal>
             <div className="services-center">
 
                 <span className="section-tag">
                     OUR CORE SERVICES
                 </span>
 
-            <h2>
+            <h2 className="section-title">
                 <span>Everything You Need,</span>
                 <span>One Partner</span>
             </h2>
@@ -368,13 +357,13 @@ export default function ServicesPage() {
 
             </div>
 
-
+</Reveal>
             {/* ================= SERVICE CARDS ================= */}
 
             {services.map((service, index) => (
 
+
                 <article
-                    key={service.title}
                     className={`orbit-service-card orbit-card-${index + 1}`}
                 >
 
@@ -436,6 +425,7 @@ export default function ServicesPage() {
 
                 </article>
 
+
             ))}
 
         </div>
@@ -450,24 +440,22 @@ export default function ServicesPage() {
 
 <section className="process-section">
 
-    <div className="services-container">
-
+    <div className="container">
         <div className="section-heading">
 
             <span className="section-tag">
                 HOW WE WORK
             </span>
 
-            <h2>
+            <h2 className="section-title">
                 Engineering & Manufacturing Solutions
             </h2>
 
-            <p>
+            <p className="section-description">
                 From supplier sourcing to international delivery, Affinity International provides end-to-end manufacturing solutions that help businesses reduce complexity, maintain quality, and deliver products with confidence.
             </p>
 
         </div>
-
         {/* Top Row */}
 
         <div className="process-row">
@@ -494,7 +482,9 @@ export default function ServicesPage() {
                 <p>We choose the most suitable manufacturing partners.</p>
             </div>
 
+
             <div className="arrow">→</div>
+
 
             <div className="process-card">
                 <div className="icon">💰</div>
@@ -511,7 +501,6 @@ export default function ServicesPage() {
         {/* Bottom Row */}
 
         <div className="process-row reverse">
-
             <div className="process-card">
                 <div className="icon">🛠️</div>
                 <h3>Manufacturing</h3>
@@ -519,6 +508,7 @@ export default function ServicesPage() {
             </div>
 
             <div className="arrow">←</div>
+
 
             <div className="process-card">
                 <div className="icon">✅</div>
@@ -558,20 +548,20 @@ export default function ServicesPage() {
 
 <section className="industries-section">
 
-    <div className="services-container">
+    <div className="container">
 
-        <div className="section-heading">
+        <div className="section-header">
 
             <span className="section-tag">
                 INDUSTRIES WE SERVE
             </span>
 
-            <h2>
+            <h2 className="section-title">
                 Engineering Solutions Across
                 Diverse Industries
             </h2>
 
-            <p>
+            <p className="section-description">
                 Our engineering expertise, manufacturing network and quality-driven
                 approach enable us to support businesses across multiple industries
                 with reliable sourcing, production and global delivery solutions.
@@ -580,7 +570,7 @@ export default function ServicesPage() {
         </div>
 
         <div className="industries-grid">
-
+<Reveal delay={0.1}>
             <div className="industry-card">
                 <img src="/images/industries/agriculture.jpg" alt="Agriculture" />
                 <div className="industry-overlay">
@@ -591,6 +581,8 @@ export default function ServicesPage() {
                     </p>
                 </div>
             </div>
+</Reveal>
+<Reveal delay={0.2}>
 
             <div className="industry-card">
                 <img src="/images/industries/automotive.jpg" alt="Automotive" />
@@ -602,7 +594,8 @@ export default function ServicesPage() {
                     </p>
                 </div>
             </div>
-
+</Reveal>
+<Reveal delay={0.3}>
             <div className="industry-card">
                 <img src="/images/industries/marine.jpg" alt="Marine" />
                 <div className="industry-overlay">
@@ -613,7 +606,8 @@ export default function ServicesPage() {
                     </p>
                 </div>
             </div>
-
+</Reveal>
+<Reveal delay={0.4}>
             <div className="industry-card">
                 <img src="/images/industries/industrial.jpg" alt="Industrial Equipment" />
                 <div className="industry-overlay">
@@ -624,7 +618,8 @@ export default function ServicesPage() {
                     </p>
                 </div>
             </div>
-
+</Reveal>
+<Reveal delay={0.5}>
             <div className="industry-card">
                 <img src="/images/industries/construction.jpg" alt="Construction" />
                 <div className="industry-overlay">
@@ -635,7 +630,8 @@ export default function ServicesPage() {
                     </p>
                 </div>
             </div>
-
+</Reveal>
+<Reveal delay={0.6}>
             <div className="industry-card">
                 <img src="/images/industries/energy.jpg" alt="Energy" />
                 <div className="industry-overlay">
@@ -646,7 +642,8 @@ export default function ServicesPage() {
                     </p>
                 </div>
             </div>
-
+</Reveal>
+<Reveal delay={0.7}>
             <div className="industry-card">
                 <img src="/images/industries/oem.jpg" alt="OEM Manufacturing" />
                 <div className="industry-overlay">
@@ -657,7 +654,8 @@ export default function ServicesPage() {
                     </p>
                 </div>
             </div>
-
+</Reveal>
+<Reveal delay={0.8}>
             <div className="industry-card">
                 <img src="/images/industries/heavy-equipment.jpg" alt="Heavy Equipment" />
                 <div className="industry-overlay">
@@ -668,7 +666,7 @@ export default function ServicesPage() {
                     </p>
                 </div>
             </div>
-
+</Reveal>
         </div>
 
     </div>
@@ -681,25 +679,25 @@ export default function ServicesPage() {
 <section className="comparison-section">
 
     <div className="comparison-container">
-
+<Reveal>
         {/* Heading */}
-        <div className="comparison-heading">
+        <div className="section-header">
 
             <span className="section-tag">
                 THE AFFINITY ADVANTAGE
             </span>
 
-            <h2>
+            <h2 className="section-title">
                 A Smarter Way to Source
             </h2>
 
-            <p>
+            <p className="section-description">
                 Compare different sourcing approaches and see how Affinity
                 simplifies manufacturing through one coordinated partnership.
             </p>
 
         </div>
-
+</Reveal>
 
         {/* Comparison Table */}
         <div className="comparison-table-wrapper">
@@ -707,7 +705,7 @@ export default function ServicesPage() {
             <div className="comparison-table">
 
                 {/* ================= HEADER ================= */}
-
+<Reveal>
                 <div className="comparison-row comparison-header">
 
                     <div className="comparison-feature">
@@ -919,12 +917,12 @@ export default function ServicesPage() {
                     </div>
 
                 </div>
-
+</Reveal>
             </div>
 
         </div>
         {/* ================= COMPARISON CONCLUSION ================= */}
-
+<Reveal>
 <div className="comparison-conclusion">
 
     <div className="comparison-step">
@@ -951,7 +949,7 @@ export default function ServicesPage() {
     </div>
 
 </div>
-
+</Reveal>
     </div>
 
 </section>
@@ -961,25 +959,25 @@ export default function ServicesPage() {
 
 <section className="network-section">
 
-    <div className="services-container">
+    <div className="container">
 
         <div className="network-grid">
 
             {/* ================= LEFT CONTENT ================= */}
-
+<Reveal>
             <div className="network-content">
 
                 <span className="section-tag">
                     OUR MANUFACTURING NETWORK
                 </span>
 
-                <h2>
+                <h2 className="section-title">
                     Connected to the
                     <br />
                     Right Capabilities
                 </h2>
 
-                <p className="network-intro">
+                <p className="section-description network-intro">
                     Through established manufacturing relationships across India,
                     Affinity connects each project with suppliers suited to its
                     technical, quality, and production requirements.
@@ -1016,7 +1014,7 @@ export default function ServicesPage() {
                 </div>
 
             </div>
-
+</Reveal>
 
             {/* ================= RIGHT VISUAL ================= */}
 
@@ -1027,7 +1025,7 @@ export default function ServicesPage() {
                 <div className="network-circle network-circle-one"></div>
                 <div className="network-circle network-circle-two"></div>
 
-
+<Reveal delay={0.1}>
                 {/* MAP */}
 
                 <div className="network-map">
@@ -1088,7 +1086,7 @@ export default function ServicesPage() {
                     </div>
 
                 </div>
-
+</Reveal>
             </div>
 
         </div>
@@ -1096,10 +1094,17 @@ export default function ServicesPage() {
     </div>
 
 </section>
-
+<Reveal>
 {/* ================= FAQ ================= */}
-<FAQ />
+<FAQ />        </Reveal>
+     
+     <Reveal>
       <Footer />
+</Reveal>
     </>
+    
   );
+
+
+
 }

@@ -92,9 +92,9 @@ export default function Footer() {
               <ul>
 
                 <li><a href="/about">About Us</a></li>
-                <li><a href="/process">Our Process</a></li>
-                <li><a href="/quality">Quality Assurance</a></li>
-                <li><a href="/export">Global Export</a></li>
+                <li><a href="#Process">Our Process</a></li>
+                <li><a href="/services">Services</a></li>
+                <li><a href="/products">Products</a></li>
                 <li><a href="/contact">Contact</a></li>
 
               </ul>

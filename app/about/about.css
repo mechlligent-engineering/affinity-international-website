@@ -3,30 +3,40 @@
 ===================================================== */
 
 .about-hero{
-    height:45vh;
-    min-height:360px;
+    position: relative;
+    height: 45vh;
+    min-height: 360px;
 
-    background:
-        linear-gradient(rgba(26,14,12,.72), rgba(26,14,12,.72)),
-        url("/images/factory-bg.jpg");
+    background: url("/images/factory-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 
-    background-size:cover;
-    background-position:center;
-    background-repeat:no-repeat;
-
-    display:flex;
-    align-items:center;
-    justify-content:center;
+    display: flex;
+    align-items: center;
 }
 
 .about-hero-overlay{
-    width:100%;
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        rgba(26,14,12,.72),
+        rgba(26,14,12,.72)
+    );
+
+    display: flex;
+    align-items: center;
 }
 
 .about-container{
+    width:100%;
     max-width:1200px;
     margin:auto;
     padding:0 24px;
+
+    position:relative;
+    z-index:2;
 }
 
 .about-eyebrow{
@@ -40,7 +50,7 @@
 }
 
 .about-hero h1{
-    font-family:"Manrope",sans-serif;
+    font-family:var(--font-heading);
     color:#fff;
     font-size:3rem;
     font-weight:700;
@@ -65,7 +75,7 @@
 .about-company{
 
     padding:100px 0;
-    background:#fff;
+    background:var(--surface);
 
 }
 
@@ -89,15 +99,9 @@
     box-shadow:var(--shadow-lg);
 
 }
-
 .about-company-content h2{
 
-    font-family:"Manrope",sans-serif;
-    font-size:2.3rem;
-    line-height:1.2;
     margin:18px 0 28px;
-
-    color:#111;
 
 }
 
@@ -128,7 +132,7 @@
 
     margin-bottom:6px;
 
-    font-family:"Manrope",sans-serif;
+    font-family:var(--font-heading);
 
 }
 
@@ -160,23 +164,6 @@ OUR FOUNDATION
 
 }
 
-.about-section-heading{
-
-    text-align:center;
-
-    margin-bottom:55px;
-
-}
-
-.about-section-heading h2{
-
-    font-family:"Manrope",sans-serif;
-    font-size:2.3rem;
-    margin:18px 0 28px;
-
-    color:var(--text-dark);
-
-}
 
 .about-mvv-grid{
 
@@ -190,12 +177,6 @@ OUR FOUNDATION
 
 .about-mvv-card{
 
-    background:#fff;
-
-    border:1px solid #e8ece8;
-
-    border-radius:28px;
-
     padding:28px;
 
     min-height:210px;
@@ -206,15 +187,13 @@ OUR FOUNDATION
 
     justify-content:flex-start;
 
-    transition:.3s ease;
-
 }
 
 .about-mvv-card:hover{
 
     transform:translateY(-8px);
 
-    border-color:#78B428;
+    border-color:var(--accent);
 
     box-shadow:0 15px 40px rgba(0,0,0,.08);
 
@@ -228,7 +207,7 @@ OUR FOUNDATION
 
     border-radius:14px;
 
-    background:#f8f2dc;
+    background:var(--accent-soft);
     color:var(--accent);
 
     display:flex;
@@ -245,29 +224,10 @@ OUR FOUNDATION
 
 .about-mvv-card h3{
 
-    font-family:"Manrope",sans-serif;
-
-    font-size:1.45rem;
-
     font-weight:650;
 
-    color:#111;
-
-    margin-bottom:18px;
-
 }
 
-.about-mvv-card p{
-
-    color:#555;
-
-    line-height:1.9;
-
-    font-size:1rem;
-
-    margin:0;
-
-}
 
 .about-mvv-card ul{
 
@@ -287,7 +247,7 @@ OUR FOUNDATION
 
     margin-bottom:16px;
 
-    color:#555;
+    color:var(--text-dark);
 
     line-height:1.7;
 
@@ -301,7 +261,7 @@ OUR FOUNDATION
 
     left:0;
 
-    color:#78B428;
+    color:var(--accent);
 
     font-weight:bold;
 
@@ -319,7 +279,7 @@ OUR PROCESS
 
 .about-process{
     padding:50px 0;
-    background:#f8faf8;
+    background:var(--cream);
     position:relative;
     overflow:hidden;
 }
@@ -344,7 +304,7 @@ OUR PROCESS
 
     width:4px;
 
-    background:#dce8d8;
+    background:var(--beige);
 
     transform:translateX(-50%);
 
@@ -382,13 +342,13 @@ OUR PROCESS
 
     width:43%;
 
-    background:#fff;
+    background:var(--surface);
 
     border-radius:20px;
 
     padding:16px;
 
-    border:1px solid #e8ece8;
+    border:1px solid var(--beige);
 
     box-shadow:0 15px 40px rgba(0,0,0,.05);
 
@@ -448,7 +408,7 @@ OUR PROCESS
 
     border-radius:50%;
 
-    background:#f8f2dc;
+   background:var(--accent-soft);
 
     display:flex;
 
@@ -478,17 +438,17 @@ OUR PROCESS
 
     font-size:1.4rem;
 
-    color:#0d1f16;
+    color:var(--text-dark);
 
     margin-bottom:14px;
 
-    font-family:Manrope,sans-serif;
+    font-family:var(--font-heading);
 
 }
 
 .timeline-card p{
 
-    color:#666;
+    color:var(--text-gray);
 
     line-height:1.8;
 
@@ -522,7 +482,7 @@ OUR PROCESS
 
     border-radius:50%;
 
-    background:#fff;
+    background:var(--surface);
 
     border:4px solid var(--accent);
 
@@ -559,7 +519,7 @@ OUR PROCESS
 
     height:95px;
 
-    background:#dce8d8;
+    background:var(--beige);
 
 }
 
@@ -636,7 +596,7 @@ CARD CONNECTORS
 
     transform:translateX(-50%);
 
-    background:rgba(217,180,59,.15);
+    background:var(--accent-glow);
 
     filter:blur(18px);
 
@@ -699,7 +659,7 @@ GLOBAL PRESENCE
 
 .about-global{
     padding:50px 0 50px;
-    background:#fff;
+    background:var(--surface);
 }
 
 .global-grid{
@@ -742,9 +702,10 @@ GLOBAL PRESENCE
 
     border-radius:50%;
 
-    background:#78B428;
+    background:var(--accent);
 
-    box-shadow:0 0 18px rgba(217,180,59,.6);
+    box-shadow:
+    0 0 18px var(--accent-shadow);
 
     animation:pulse 2.5s infinite;
 
@@ -793,13 +754,13 @@ GLOBAL PRESENCE
 
 .global-card{
 
-    background:#fff;
+    background:var(--surface);
 
     padding:20px 24px;
 
     border-radius:22px;
 
-    border:1px solid #e8ece8;
+    border:1px solid var(--beige);
 
     transition:.35s;
 
@@ -819,7 +780,7 @@ GLOBAL PRESENCE
 
 .global-card h3{
 
-    font-family:Manrope,sans-serif;
+    font-family:var(--font-heading);
 
     color:var(--primary);
 
@@ -831,7 +792,7 @@ GLOBAL PRESENCE
 
 .global-card p{
 
-    color:#666;
+    color:var(--text-gray);
 
     line-height:1.5;
     font-size:0.85rem;

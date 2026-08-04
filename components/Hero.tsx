@@ -1,3 +1,5 @@
+import Reveal from "./Reveal";
+
 export default function Hero() {
   return (
     <section className="hero" id="home">
@@ -26,7 +28,7 @@ export default function Hero() {
           </p>
 
         </div>
-
+<Reveal>
         {/* Right Side */}
         <div className="hero-buttons">
 
@@ -39,7 +41,7 @@ export default function Hero() {
           </a>
 
         </div>
-
+</Reveal>
       </div>
 
     </section>

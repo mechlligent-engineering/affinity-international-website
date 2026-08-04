@@ -1,7 +1,8 @@
 "use client";
 
-import Link from "next/dist/client/link";
+import Link from "next/link";
 import Image from "next/image";
+import Reveal from "./Reveal";
 
 const features = [
   "Tractor Components",
@@ -21,64 +22,99 @@ export default function Agricultural() {
 
         <div className="agriculture-grid">
 
-          {/* LEFT */}
+          {/* ================= LEFT ================= */}
 
           <div className="agriculture-content">
 
-            <span className="section-tag">
-              PRIMARY SPECIALIZATION
-            </span>
+            <Reveal>
+              <span className="section-tag">
+                PRIMARY SPECIALIZATION
+              </span>
 
-            <h2 className="section-title">
-            Agricultural Manufacturing -
-            <br />
+              <h2 className="section-title">
+                Agricultural Manufacturing -
+                <br />
+                Our Strongest Manufacturing Segment
+              </h2>
 
-            Our Strongest Manufacturing Segment
-            </h2>
-
-            <p className="section-description agriculture-description">
-              Affinity International specializes in sourcing and manufacturing
-              high-quality agricultural machinery components through a trusted
-              network of certified Indian manufacturing partners. From tractor
-              assemblies to precision gearbox components, we provide reliable,
-              export-ready engineering solutions for OEMs across the globe.
-            </p>
+              <p className="section-description agriculture-description">
+                Affinity International specializes in sourcing and manufacturing
+                high-quality agricultural machinery components through a trusted
+                network of certified Indian manufacturing partners. From tractor
+                assemblies to precision gearbox components, we provide reliable,
+                export-ready engineering solutions for OEMs across the globe.
+              </p>
+            </Reveal>
 
             <div className="feature-grid">
 
-              {features.map((item) => (
-                <div className="feature-item" key={item}>
-                  <span className="feature-icon">✓</span>
-                  <span>{item}</span>
-                </div>
+              {features.map((item, index) => (
+
+                <Reveal
+                  key={item}
+                  delay={0.15 + index * 0.06}
+                >
+
+                  <div className="feature-item">
+
+                    <span className="feature-icon">
+                      ✓
+                    </span>
+
+                    <span>{item}</span>
+
+                  </div>
+
+                </Reveal>
+
               ))}
 
             </div>
 
-          <Link href="/agriculture" className="btn btn-green agri-btn">
-            Discover Affinity
-          </Link>
+            <Reveal delay={0.7}>
+
+              <Link
+                href="/agriculture"
+                className="btn btn-green agri-btn"
+              >
+                Know More
+              </Link>
+
+            </Reveal>
 
           </div>
 
-          {/* RIGHT */}
+          {/* ================= RIGHT ================= */}
 
           <div className="agriculture-image">
 
-            <Image
-              src="/images/tractor.jpg"
-              alt="Agricultural Machinery"
-              width={700}
-              height={700}
-            />
+            <Reveal delay={0.3}>
 
-            <div className="floating-card top">
-              🌍 Export to Multiple Countries
-            </div>
+<Image
+    src="/images/tractor.jpg"
+    alt="Agricultural Machinery"
+    width={900}
+    height={480}
+    className="agriculture-img"
+/>
 
-            <div className="floating-card bottom">
-              ✓ OEM Manufacturing Network
-            </div>
+            </Reveal>
+
+            <Reveal delay={0.55}>
+
+              <div className="floating-card top">
+                🌍 Export to Multiple Countries
+              </div>
+
+            </Reveal>
+
+            <Reveal delay={0.7}>
+
+              <div className="floating-card bottom">
+                ✓ OEM Manufacturing Network
+              </div>
+
+            </Reveal>
 
           </div>
 

@@ -14,6 +14,7 @@ import {
   Package,
   Cpu,
 } from "lucide-react";
+import Reveal from "@/components/Reveal";
 
 const categories = [
 
@@ -140,12 +141,9 @@ process:"Custom Manufacturing"
 ];
 
 export default function AgriculturePage(){
-    const [openCard,setOpenCard] = useState<number | null>(null);
 
-    const toggleCard = (index:number)=>{
-    setOpenCard(openCard===index ? null : index);
-};
-
+const [selectedCategory, setSelectedCategory] =
+    useState<typeof categories[0] | null>(null);
 return(
 
 <>
@@ -155,18 +153,19 @@ return(
 {/*==================================
 HERO
 ==================================*/}
+<Reveal>
+<section className="page-hero agri-hero">
 
-<section className="agri-hero">
+<div className="page-hero-overlay">
 
-<div className="agri-overlay">
+<div className="container">
+<div className="page-hero-content">
 
-<div className="agri-container">
-
-<span className="agri-eyebrow">
+<span className="section-tag">
 Primary Specialization
 </span>
 
-<h1>
+<h1 className="page-hero-title">
 
 Precision Agricultural
 <br/>
@@ -174,7 +173,7 @@ Engineering Components
 
 </h1>
 
-<p>
+<p className="page-hero-description">
 
 Affinity International supplies precision agricultural
 machinery components for OEMs and global manufacturers,
@@ -186,9 +185,10 @@ quality assurance and worldwide export coordination.
 </div>
 
 </div>
+</div>
 
 </section>
-
+</Reveal>
 
 {/*==================================
 MARKET HIGHLIGHT
@@ -196,7 +196,8 @@ MARKET HIGHLIGHT
 
 <section className="market-highlight">
 
-    <div className="agri-container">
+    <div className="container">
+        <Reveal>
 
         <div className="market-card">
 
@@ -220,8 +221,10 @@ MARKET HIGHLIGHT
                 </p>
 
             </div>
+            
 
         </div>
+        </Reveal>
 
     </div>
 
@@ -233,15 +236,15 @@ COMPONENTS
 
 <section className="component-section">
 
-<div className="agri-container">
+<div className="container">
 
-<div className="section-heading">
+<div className="section-header">
 
-<span>
+<span className="section-tag">
 AGRICULTURAL COMPONENTS
 </span>
 
-<h2>
+<h2 className="section-title">
 
 8 Specialized Agricultural
 <br/>
@@ -249,7 +252,7 @@ Component Categories
 
 </h2>
 
-<p>
+<p className="section-description">
 
 From tractor assemblies to precision agricultural
 components, we manufacture and source OEM-quality
@@ -263,8 +266,13 @@ parts for global agricultural equipment companies.
 
 {categories.map((item,index)=>(
 
+<Reveal
+key={item.title}
+delay={index * 0.08}
+>
+
 <div
-className={`component-card ${openCard===index ? "active" : ""}`}
+className="component-card primary-card"
 key={item.title}
 >
 
@@ -274,13 +282,13 @@ key={item.title}
 
 </div>
 
-<h3>
+<h3 className="card-title">
 
 {item.title}
 
 </h3>
 
-<p>
+<p className="card-text">
 
 {item.description}
 
@@ -288,24 +296,146 @@ key={item.title}
 
 <button
 className="view-btn"
-onClick={()=>toggleCard(index)}
+onClick={() => setSelectedCategory(item)}
 >
 
-{openCard===index ?
-
-"Show Less ↑"
-
-:
-
-"View Components →"
-
-}
+View Components →
 
 </button>
 
-{openCard===index &&(
+</div>
+</Reveal>
+))}
 
-<div className="expanded-content">
+</div>
+</div>
+
+
+</section>
+
+
+{/* ==================================
+    MATERIALS
+================================== */}
+
+<section className="materials-section">
+
+    <div className="container">
+<Reveal>
+
+       <div className="section-header">
+
+            <span className="section-tag">
+                MATERIALS
+            </span>
+
+            <h2 className="section-title">
+                Materials for Agricultural Applications
+            </h2>
+
+            <p className="section-description">
+                Agricultural machinery operates in demanding environments.
+                We manufacture components using durable engineering materials
+                suited for heavy-duty field applications.
+            </p>
+
+        </div>
+
+        <div className="materials-grid">
+<Reveal delay={0.1}>
+            <div className="material-card">
+
+                <h3>Metals</h3>
+
+                <ul>
+                    <li>Mild Steel</li>
+                    <li>Stainless Steel</li>
+                    <li>Carbon Steel</li>
+                    <li>Cast Iron</li>
+                    <li>Ductile Iron</li>
+                    <li>Aluminium</li>
+                    <li>Brass</li>
+                    <li>Copper</li>
+                </ul>
+
+            </div>
+</Reveal>
+<Reveal delay={0.2}>
+
+            <div className="material-card">
+
+                <h3 className="card-title">Engineering Plastics</h3>
+
+                <ul>
+                    <li>Nylon</li>
+                    <li>ABS</li>
+                    <li>Polypropylene (PP)</li>
+                    <li>HDPE</li>
+                    <li>Delrin</li>
+                    <li>POM</li>
+                </ul>
+
+            </div>
+</Reveal>
+<Reveal delay={0.3}>
+            <div className="material-card">
+
+                <h3 className="card-title">Rubber & Elastomers</h3>
+
+                <ul>
+                    <li>Natural Rubber</li>
+                    <li>EPDM</li>
+                    <li>Silicone</li>
+                    <li>Nitrile (NBR)</li>
+                    <li>Neoprene</li>
+                </ul>
+
+            </div>
+</Reveal>
+        </div>
+</Reveal>
+    </div>
+
+</section>
+
+{selectedCategory && (
+
+<div
+className="modal-overlay"
+onClick={() => setSelectedCategory(null)}
+>
+
+<div
+className="component-modal"
+onClick={(e)=>e.stopPropagation()}
+>
+
+<button
+className="modal-close"
+onClick={() => setSelectedCategory(null)}
+>
+
+×
+
+</button>
+
+<span className="section-tag">
+
+Component Details
+
+</span>
+
+<h2>
+
+{selectedCategory.title}
+
+</h2>
+
+<p>
+
+{selectedCategory.description}
+
+</p>
 
 <div className="expand-block">
 
@@ -317,11 +447,11 @@ Manufactured Components
 
 <ul>
 
-{item.components.map((component)=>(
+{selectedCategory.components.map(component=>(
 
 <li key={component}>
 
-✓ {component}
+{component}
 
 </li>
 
@@ -341,7 +471,7 @@ Materials
 
 <p>
 
-{item.materials}
+{selectedCategory.materials}
 
 </p>
 
@@ -357,7 +487,7 @@ Manufacturing
 
 <p>
 
-{item.process}
+{selectedCategory.process}
 
 </p>
 
@@ -365,100 +495,9 @@ Manufacturing
 
 </div>
 
+</div>
+
 )}
-
-</div>
-
-))}
-
-</div>
-</div>
-
-
-</section>
-
-
-{/* ==================================
-    MATERIALS
-================================== */}
-
-<section className="materials-section">
-
-    <div className="agri-container">
-
-        <div className="section-heading">
-
-            <span className="section-eyebrow">
-                MATERIALS
-            </span>
-
-            <h2>
-                Materials for Agricultural Applications
-            </h2>
-
-            <p>
-                Agricultural machinery operates in demanding environments.
-                We manufacture components using durable engineering materials
-                suited for heavy-duty field applications.
-            </p>
-
-        </div>
-
-        <div className="materials-grid">
-
-            <div className="material-card">
-
-                <h3>Metals</h3>
-
-                <ul>
-                    <li>Mild Steel</li>
-                    <li>Stainless Steel</li>
-                    <li>Carbon Steel</li>
-                    <li>Cast Iron</li>
-                    <li>Ductile Iron</li>
-                    <li>Aluminium</li>
-                    <li>Brass</li>
-                    <li>Copper</li>
-                </ul>
-
-            </div>
-
-            <div className="material-card">
-
-                <h3>Engineering Plastics</h3>
-
-                <ul>
-                    <li>Nylon</li>
-                    <li>ABS</li>
-                    <li>Polypropylene (PP)</li>
-                    <li>HDPE</li>
-                    <li>Delrin</li>
-                    <li>POM</li>
-                </ul>
-
-            </div>
-
-            <div className="material-card">
-
-                <h3>Rubber & Elastomers</h3>
-
-                <ul>
-                    <li>Natural Rubber</li>
-                    <li>EPDM</li>
-                    <li>Silicone</li>
-                    <li>Nitrile (NBR)</li>
-                    <li>Neoprene</li>
-                </ul>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
 
 
 <Footer/>

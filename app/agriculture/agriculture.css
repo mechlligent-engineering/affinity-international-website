@@ -3,83 +3,8 @@ HERO
 =========================================*/
 
 .agri-hero{
-
-height:45vh;
-min-height:360px;
-
-background:
-linear-gradient(rgba(26,14,12,.88),rgba(26,14,12,.75)),
-url("/images/agricultural/agri-hero.jpg");
-
-background-size:cover;
-background-position:center;
-
-display:flex;
-align-items:center;
-
+    background-image:url("/images/agri-hero.jpg");
 }
-
-.agri-overlay{
-
-width:100%;
-
-}
-
-.agri-container{
-    max-width:1320px;
-    margin:auto;
-    padding:0 24px;
-}
-
-.agri-eyebrow{
-
-display:inline-block;
-
-color:var(--accent);
-
-font-size:.9rem;
-
-font-weight:600;
-
-letter-spacing:2px;
-
-text-transform:uppercase;
-
-margin-bottom:18px;
-
-}
-
-.agri-hero h1{
-
-font-family:"Manrope",sans-serif;
-
-font-size:3rem;
-
-font-weight:700;
-
-line-height:1.15;
-
-color:#fff;
-
-margin-bottom:22px;
-
-}
-
-.agri-hero p{
-
-max-width:700px;
-
-font-family:"Poppins",sans-serif;
-
-font-size:1.05rem;
-
-line-height:1.8;
-
-color:#d8ded9;
-
-}
-
-
 
 
 /*==================================
@@ -96,7 +21,7 @@ MARKET HIGHLIGHT
 
 .market-card{
 
-    background:#fff;
+    background:var(--surface);
 
     border:1px solid rgba(217,180,59,.35);
 
@@ -135,7 +60,7 @@ MARKET HIGHLIGHT
 
 .market-content h3{
 
-    font-family:"Manrope",sans-serif;
+    font-family:var(--font-heading);
 
     font-size:1.2rem;
 
@@ -170,96 +95,63 @@ background:var(--cream);
 
 }
 
-.section-heading{
-
-text-align:center;
-
-max-width:760px;
-
-margin:auto auto 60px;
-
-}
-
-.section-heading span{
-
-color:var(--accent);
-
-letter-spacing:2px;
-
-font-size:.9rem;
-
-font-weight:600;
-
-text-transform:uppercase;
-
-}
-
-.section-heading h2{
-
-font-family:"Manrope",sans-serif;
-
-font-size:2.3rem;
-
-
-color:var(--text-dark);
-    
-margin:18px 0;
-
-line-height:1.2;
-
-}
-
-.section-heading p{
-
-font-family:"Poppins",sans-serif;
-
-font-size:1.05rem;
-
-line-height:1.8;
-
-color:var(--text-gray);
-
-}
-
 /*=========================================
 GRID
 =========================================*/
 
 .component-grid{
-
-display:grid;
-
-grid-template-columns:repeat(4,1fr);
-
-gap:26px;
-
+    display:grid;
+    grid-template-columns:repeat(4, minmax(280px, 1fr));
+    gap:26px;
 }
 
 .component-card{
 
-    background:var(--surface);
+    background: var(--surface);
 
-    border-radius:20px;
+    border-radius: 20px;
 
-    padding:30px;
+    padding: 30px;
 
-    border:1px solid rgba(26,14,12,.08);
+    border: 3px solid rgba(121, 41, 41, 0.316);
 
-    transition:.35s;
+    transition: all .35s ease;
 
-    min-height:300px;
+    min-height: 380px;
 
-    display:flex;
+    display: flex;
+    flex-direction: column;
 
-    flex-direction:column;
+    /* Default premium look */
+    box-shadow:
+        0 8px 20px rgba(86,24,24,.06),
+        0 2px 8px rgba(0,0,0,.03);
 
 }
 
+
+
 .component-card:hover{
 
-    transform:translateY(-6px);
+    transform: translateY(-8px);
 
-    box-shadow:var(--shadow-md);
+    border-color: rgba(120,32,32,.38);
+
+    box-shadow:
+        0 28px 38px rgba(86,24,24,.16),
+        0 0 18px rgba(120,32,32,.10);
+
+}
+
+.component-card.active{
+
+    transform: translateY(-8px);
+
+    border-color: rgba(120,32,32,.55);
+
+    box-shadow:
+        0 24px 48px rgba(86,24,24,.22),
+        0 0 24px rgba(120,32,32,.15);
 
 }
 .component-icon{
@@ -269,7 +161,7 @@ gap:26px;
 
     background:rgba(217,180,59,.12);
 
-    color:var(--accent);
+    color:maroon;
 
     border-radius:16px;
 
@@ -280,9 +172,15 @@ gap:26px;
 }
 
 .component-card h3{
+
     color:var(--text-dark);
-    font-family:"Manrope",sans-serif;
+
+    font-family:var(--font-heading);
+
     font-weight:700;
+
+    min-height:72px;
+
 }
 
 .component-card p{
@@ -293,17 +191,28 @@ gap:26px;
 
     margin:16px 0;
 
-    flex:1;
+    min-height:110px;
 
 }
 
+.component-card h3{
+
+    transition: color .3s ease;
+
+}
+
+.component-card:hover h3{
+
+    color: #6b1f1f;
+
+}
 /*=========================================
 VIEW BUTTON
 =========================================*/
 
 .view-btn{
 
-    margin-top:18px;
+    margin-top:auto;
 
     border:none;
 
@@ -313,7 +222,7 @@ VIEW BUTTON
 
     cursor:pointer;
 
-    font-family:"Poppins",sans-serif;
+    font-family:var(--font-body);
 
     font-size:.95rem;
 
@@ -324,7 +233,6 @@ VIEW BUTTON
     transition:.3s;
 
 }
-
 .view-btn:hover{
 
     color:var(--primary);
@@ -383,7 +291,101 @@ transform:translateY(0);
 
 }
 
+.modal-overlay{
 
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.55);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:1000;
+
+    animation:fadeIn .25s ease;
+
+}
+
+.component-modal{
+
+    width:min(700px,90%);
+
+    max-height:85vh;
+
+    overflow:auto;
+
+    background:#fff;
+
+    border-radius:24px;
+
+    padding:40px;
+
+    position:relative;
+
+    box-shadow:0 30px 80px rgba(0,0,0,.25);
+
+    animation:popup .3s ease;
+
+}
+
+.modal-close{
+
+    position:absolute;
+
+    top:18px;
+
+    right:24px;
+
+    border:none;
+
+    background:none;
+
+    font-size:32px;
+
+    cursor:pointer;
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
+
+@keyframes popup{
+
+from{
+
+opacity:0;
+
+transform:translateY(25px) scale(.96);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0) scale(1);
+
+}
+
+}
 /*=========================================
 SECTION INSIDE CARD
 =========================================*/
@@ -402,7 +404,7 @@ SECTION INSIDE CARD
 
 .expand-block h4{
 
-    font-family:"Manrope",sans-serif;
+    font-family:var(--font-heading);
 
     font-size:1rem;
 
@@ -437,7 +439,7 @@ COMPONENT LIST
 
     margin-bottom:9px;
 
-    font-family:"Poppins",sans-serif;
+    font-family:var(--font-body);
 
     color:#5B6472;
 
@@ -495,11 +497,6 @@ grid-template-columns:repeat(2,1fr);
 
 @media(max-width:768px){
 
-.agri-hero h1{
-
-font-size:2.3rem;
-
-}
 
 .component-grid{
 
@@ -515,6 +512,11 @@ font-size:2rem;
 
 }
 
+.container{
+
+    max-width:1200px;
+
+}
 
 
 /*==================================
@@ -525,7 +527,16 @@ MATERIALS
 
     padding:90px 0;
 
-    background:var(--surface);
+    background:
+        linear-gradient(
+            rgba(40, 18, 18, 0.68),
+            rgba(40, 18, 18, 0.68)
+        ),
+        url("/images/bgbg.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
 
 }
 
@@ -543,7 +554,7 @@ MATERIALS
 
 .material-card{
 
-    background:var(--cream);
+    background:#fff;
 
     border:1px solid rgba(26,14,12,.08);
 
@@ -552,6 +563,16 @@ MATERIALS
     padding:32px;
 
     transition:.35s;
+    min-height:500px;
+
+}
+.material-card{
+
+    background: #FCFAF6;
+
+    backdrop-filter: blur(10px);
+
+    -webkit-backdrop-filter: blur(10px);
 
 }
 
@@ -565,9 +586,10 @@ MATERIALS
 
 .material-card h3{
 
-    font-family:"Manrope",sans-serif;
+    font-family:var(--font-heading);
 
     font-size:1.45rem;
+    font-weight:700;
 
     color:var(--text-dark);
 
@@ -593,7 +615,7 @@ MATERIALS
 
     margin-bottom:14px;
 
-    font-family:"Poppins",sans-serif;
+    font-family:var(--font-body);
 
     color:var(--text-gray);
 
@@ -617,6 +639,42 @@ MATERIALS
 
 }
 
+.materials-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:24px;
+
+    align-items:stretch;
+
+}
+
+.material-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    height:100%;
+
+}
+
+.materials-section .section-title{
+    color:#fff;
+}
+
+.materials-section .section-description{
+    color:rgba(255,255,255,.88);
+}
+
+.materials-section .section-tag{
+    color:var(--accent);
+}
+
+
+
 @media(max-width:991px){
 
 .materials-grid{
@@ -625,4 +683,19 @@ grid-template-columns:1fr;
 
 }
 
+}
+
+.material-card{
+    position:relative;
+}
+
+.material-card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:5px;
+    background:var(--accent);
+    border-radius:20px 20px 0 0;
 }
