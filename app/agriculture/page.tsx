@@ -109,7 +109,7 @@ process:"CNC Milling • Turning"
 },
 
 {
-title:"OEM Agricultural Spare Parts",
+title:"OEM Replacement Components",
 icon:<Package size={24}/>,
 description:"Replacement components manufactured to OEM specifications.",
 components:[
@@ -175,10 +175,7 @@ Engineering Components
 
 <p className="page-hero-description">
 
-Affinity International supplies precision agricultural
-machinery components for OEMs and global manufacturers,
-supported by engineering sourcing, manufacturing,
-quality assurance and worldwide export coordination.
+Affinity International provides precision agricultural engineering components through a trusted network of qualified manufacturing partners, supported by engineering sourcing, production coordination, quality assurance and global export management.
 
 </p>
 
@@ -254,9 +251,7 @@ Component Categories
 
 <p className="section-description">
 
-From tractor assemblies to precision agricultural
-components, we manufacture and source OEM-quality
-parts for global agricultural equipment companies.
+From tractor assemblies to precision agricultural components, Affinity International delivers OEM-quality engineering solutions through its qualified manufacturing partner network for agricultural equipment companies worldwide.
 
 </p>
 
@@ -441,7 +436,7 @@ Component Details
 
 <h4>
 
-Manufactured Components
+Typical Components
 
 </h4>
 
@@ -481,8 +476,7 @@ Materials
 
 <h4>
 
-Manufacturing
-
+Manufacturing Processes
 </h4>
 
 <p>
@@ -498,6 +492,107 @@ Manufacturing
 </div>
 
 )}
+
+{/*==================================
+WHY GLOBAL BUYERS CHOOSE AFFINITY
+==================================*/}
+
+<section className="trust-section">
+
+  <div className="container">
+
+    <Reveal>
+
+      <div className="section-header">
+
+        <span className="section-tag">
+          WHY GLOBAL BUYERS CHOOSE AFFINITY
+        </span>
+
+        <h2 className="section-title">
+          From Engineering Review to Global Delivery
+        </h2>
+
+        <p className="section-description">
+
+          Every agricultural engineering project is managed through a
+          single point of contact. From technical review and supplier
+          selection to production coordination, quality inspection and
+          export documentation, Affinity International manages every
+          stage through its qualified manufacturing partner network.
+
+        </p>
+
+      </div>
+
+    </Reveal>
+
+    <div className="trust-grid">
+
+    {/* ---------- First Row ---------- */}
+
+    <Reveal delay={0.05}>
+        <div className="trust-card">
+            <h3>Engineering Review</h3>
+            <p>
+                Technical evaluation of drawings, materials,
+                tolerances and manufacturing feasibility before
+                production begins.
+            </p>
+        </div>
+    </Reveal>
+
+    <Reveal delay={0.1}>
+        <div className="trust-card">
+            <h3>Qualified Manufacturing Partners</h3>
+            <p>
+                Projects are matched with carefully selected
+                manufacturing partners based on capability,
+                capacity and product requirements.
+            </p>
+        </div>
+    </Reveal>
+
+    <Reveal delay={0.15}>
+        <div className="trust-card">
+            <h3>Production Coordination</h3>
+            <p>
+                We coordinate manufacturing schedules,
+                communication and project execution to ensure
+                smooth delivery.
+            </p>
+        </div>
+    </Reveal>
+
+</div>
+
+<div className="trust-grid-bottom">
+
+    <Reveal delay={0.2}>
+        <div className="trust-card">
+            <h3>Quality Inspection</h3>
+            <p>
+                Components are inspected at critical stages to
+                verify compliance with customer specifications
+                before shipment.
+            </p>
+        </div>
+    </Reveal>
+
+    <Reveal delay={0.25}>
+        <div className="trust-card">
+            <h3>Export Documentation & Logistics</h3>
+            <p>
+                Complete export documentation, packaging,
+                logistics coordination and international
+                shipping support.
+            </p>
+        </div>
+    </Reveal>
+</div>
+</div>
+</section>
+
 
 
 <Footer/>

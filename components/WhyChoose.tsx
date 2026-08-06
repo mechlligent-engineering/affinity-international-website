@@ -19,7 +19,7 @@ const reasons = [
   {
     icon: <ShieldCheck size={24} />,
     title: "Trusted Manufacturing Network",
-    desc: "Carefully selected Indian manufacturing partners delivering consistent quality and reliability.",
+    desc: "Carefully evaluated manufacturing partners delivering consistent quality and reliable production.",
   },
   {
     icon: <ClipboardCheck size={24} />,
@@ -29,7 +29,7 @@ const reasons = [
   {
     icon: <Boxes size={24} />,
     title: "End-to-End Project Management",
-    desc: "From supplier selection to final delivery, every stage is coordinated through one partner.",
+    desc: "From sourcing and production coordination to export logistics, every stage is managed through one trusted partner.",
   },
   {
     icon: <Globe2 size={24} />,

@@ -434,3 +434,76 @@ RESPONSIVE
 }
 
 }
+
+
+/*==================================================
+PRIVACY CHECKBOX
+==================================================*/
+
+.privacy-check{
+    margin:18px 0 25px;
+}
+
+.privacy-check label{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    cursor:pointer;
+    color:var(--text-gray);
+    font-size:.92rem;
+    line-height:1.7;
+}
+
+.privacy-check input{
+    margin-top:4px;
+    accent-color:var(--primary);
+    cursor:pointer;
+}
+
+.privacy-check a{
+    color:var(--primary);
+    font-weight:600;
+    text-decoration:none;
+}
+
+.privacy-check a:hover{
+    color:var(--accent);
+}
+
+/*==================================================
+RESPONSE TIME
+==================================================*/
+
+.response-time{
+    margin-top:18px;
+    text-align:center;
+    color:var(--text-gray);
+    font-size:.92rem;
+    line-height:1.6;
+}
+
+.response-time strong{
+    color:var(--primary);
+    font-weight:700;
+}
+
+
+.success-message{
+
+margin-top:20px;
+
+color:#1d7a39;
+
+font-weight:600;
+
+}
+
+.error-message{
+
+margin-top:20px;
+
+color:#d62c2c;
+
+font-weight:600;
+
+}

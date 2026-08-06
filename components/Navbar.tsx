@@ -30,11 +30,11 @@ export default function Navbar() {
 
   <nav>
     <ul className={menuOpen ? "open" : ""}>
-      <li><Link href="#home">Home</Link></li>
-      <li><Link href="#about">About</Link></li>
-      <li><Link href="#services">Services</Link></li>
-      <li><Link href="#industries">Industries</Link></li>
-      <li><Link href="#whychoose">Why Choose</Link></li>
+      <li><Link href="/#home">Home</Link></li>
+      <li><Link href="/#about">About</Link></li>
+      <li><Link href="/#industries">Industries</Link></li>
+      <li><Link href="/#services">Services</Link></li>
+      <li><Link href="/#whychoose">Why Choose</Link></li>
     </ul>
   </nav>
 

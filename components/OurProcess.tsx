@@ -18,7 +18,7 @@ export default function Process() {
           </h2>
 
           <p className="section-description">
-From enquiry to global delivery — every step is managed with precision, quality, and complete transparency.   
+Every stage—from supplier identification and production coordination to quality assurance and export logistics—is managed by Affinity International through one accountable point of contact.          
           </p>
 
         </div>

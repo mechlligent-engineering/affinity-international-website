@@ -4,6 +4,7 @@ import "./terms.css";
 
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import Reveal from "@/components/Reveal";
 
 export default function TermsPage() {
     return (
@@ -11,45 +12,40 @@ export default function TermsPage() {
             <Navbar />
 
             {/* ================= HERO ================= */}
-
+<Reveal>
             <section className="privacy-hero">
 
-                <div className="privacy-hero-overlay">
+                <div className="privacy-container">
 
-                    <div className="privacy-container">
+                <span className="section-tag">
+                    LEGAL INFORMATION
+                </span>
 
-                        <span className="privacy-eyebrow">
-                            LEGAL INFORMATION
-                        </span>
-
-                        <h1>
+                        <h1 className="section-title">
                             Terms & Conditions
                         </h1>
 
-                        <p>
-                            Please read these Terms & Conditions carefully
-                            before using the Affinity International website.
-                            By accessing or using this website, you agree to
-                            comply with the terms governing its use.
+                       <p className="section-description">
+                        Please read these Terms & Conditions carefully before using the Affinity International website. By accessing or using this website, you acknowledge and agree to be bound by these Terms & Conditions.
                         </p>
 
-                        <span className="privacy-date">
+                        <span className="updated">
                             Last Updated • August 2026
                         </span>
 
                     </div>
 
-                </div>
+                
 
             </section>
-
+</Reveal>
             {/* ================= CONTENT ================= */}
 
             <section className="privacy-content">
 
                 <div className="privacy-container">
-
-                    <div className="privacy-card">
+<Reveal>
+                    <div className="privacy-box">
 
                         <div className="policy-block">
 
@@ -73,7 +69,7 @@ export default function TermsPage() {
                             <p>
                                 This website is intended to provide information
                                 about Affinity International, its services,
-                                products, and manufacturing capabilities.
+                                products, engineering sourcing services, manufacturing coordination and export capabilities.
                                 You agree to use the website only for lawful
                                 purposes and not to interfere with its normal
                                 operation or security.
@@ -107,9 +103,7 @@ export default function TermsPage() {
                                 Product descriptions, specifications,
                                 photographs, and technical information are
                                 provided for general reference only.
-                                Actual products may vary depending on customer
-                                requirements, manufacturing methods, and
-                                continuous product improvements.
+                                The products, images and technical information presented on this website are intended to illustrate the types of engineering sourcing and manufacturing solutions offered by Affinity International. Product specifications and final deliverables may vary depending on customer requirements and project scope.
                             </p>
 
                         </div>
@@ -120,11 +114,18 @@ export default function TermsPage() {
                             <h2>5. Quotations & Orders</h2>
 
                             <p>
-                                Any quotation provided by Affinity
-                                International is subject to technical review,
-                                commercial agreement, and product availability.
-                                Submission of an enquiry through this website
-                                does not constitute acceptance of an order.
+                            Submission of an enquiry through this website does not constitute acceptance of an order or create any contractual obligation. All quotations are subject to technical review, commercial agreement, manufacturing feasibility and final written confirmation by Affinity International.
+                            </p>
+
+                        </div>
+
+
+                            <div className="policy-block">
+
+                            <h2>6. Confidential Information</h2>
+
+                            <p>
+                            Customers are requested not to upload confidential information unless appropriate confidentiality arrangements have been agreed. Any technical drawings or documents voluntarily submitted through the quotation form will be handled with reasonable care and used only for evaluating the enquiry and providing engineering sourcing services.
                             </p>
 
                         </div>
@@ -132,7 +133,7 @@ export default function TermsPage() {
 
                         <div className="policy-block">
 
-                            <h2>6. Third-Party Links</h2>
+                            <h2>7. Third-Party Links</h2>
 
                             <p>
                                 This website may contain links to external
@@ -147,14 +148,14 @@ export default function TermsPage() {
 
                         <div className="policy-block">
 
-                            <h2>7. Limitation of Liability</h2>
+                            <h2>8. Limitation of Liability</h2>
 
                             <p>
                                 Affinity International shall not be liable for
                                 any direct, indirect, incidental, or
                                 consequential damages arising from the use of
                                 this website or reliance on any information
-                                published on it.
+                                made available through it.
                             </p>
 
                         </div>
@@ -162,7 +163,7 @@ export default function TermsPage() {
 
                         <div className="policy-block">
 
-                            <h2>8. Changes to These Terms</h2>
+                            <h2>9. Changes to These Terms</h2>
 
                             <p>
                                 We reserve the right to update or modify these
@@ -177,7 +178,7 @@ export default function TermsPage() {
 
                         <div className="policy-block">
 
-                            <h2>9. Governing Law</h2>
+                            <h2>10. Governing Law</h2>
 
                             <p>
                                 These Terms & Conditions shall be governed by
@@ -192,7 +193,7 @@ export default function TermsPage() {
 
                         <div className="policy-block">
 
-                            <h2>10. Contact Information</h2>
+                            <h2>11. Contact Information</h2>
 
                             <p>
                                 If you have any questions regarding these
@@ -204,8 +205,7 @@ export default function TermsPage() {
                         </div>
 
                     </div>
-
-                </div>
+</Reveal></div>
 
             </section>
 

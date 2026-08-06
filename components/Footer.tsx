@@ -21,7 +21,7 @@ export default function Footer() {
           <h2 className="section-title footer-cta-title">Ready to Get Started?</h2>
 
           <p className="section-description footer-cta-description">
-            Partner with Affinity International for engineering sourcing, qualified manufacturing, quality assurance and global export support—all through one trusted point of contact.
+Partner with Affinity International for engineering sourcing, manufacturing coordination, quality assurance and global export solutions—all managed through one trusted point of contact.          
           </p>
 
           <div className="cta-buttons">
@@ -65,14 +65,11 @@ export default function Footer() {
             </div>
 
               <p className="section-description footer-company-description">
-                India's trusted engineering sourcing and manufacturing
-                partner. We connect global buyers with qualified Indian
-                manufacturers through one accountable engineering network.
+Engineering sourcing, manufacturing coordination and export solutions delivered through a trusted network of qualified Indian manufacturing partners.
               </p>
 
               <div className="country-tags">
 
-                <span><FiGlobe /> Europe</span>
                 <span><FiGlobe /> Canada</span>
                 <span><FiGlobe /> Australia</span>
                 <span><FiGlobe /> Middle East</span>
@@ -91,15 +88,16 @@ export default function Footer() {
 
               <ul>
 
-                <li><a href="/about">About Us</a></li>
-                <li><a href="#Process">Our Process</a></li>
-                <li><a href="/services">Services</a></li>
+                <li><a href="/#about">About Us</a></li>
+                <li><a href="/#process">Our Process</a></li>
+                <li><a href="/#services">Services</a></li>
                 <li><a href="/products">Products</a></li>
                 <li><a href="/contact">Contact</a></li>
 
               </ul>
 
             </div>
+
 
             {/* Products */}
 

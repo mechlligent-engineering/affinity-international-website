@@ -74,13 +74,11 @@ export default function Services() {
     <span className="section-tag">OUR SERVICES</span>
 
         <h2 className="section-title services-title">
-          Engineering & Manufacturing Services
+          Engineering Sourcing & Manufacturing Coordination
         </h2>
 
         <p className="section-description services-subtitle">
-          Supporting your journey from supplier selection to worldwide
-          delivery through reliable engineering, manufacturing,
-          quality assurance and logistics expertise.
+          From supplier selection and engineering review to production coordination, quality assurance and worldwide export logistics, Affinity International manages every stage through one trusted point of contact.
         </p>
 </Reveal>
         <div
@@ -143,8 +141,7 @@ export default function Services() {
         <div className="services-footer">
 
           <p>
-            Discover how Affinity International manages every
-            stage of your manufacturing journey.
+Discover how Affinity International manages every stage of your engineering sourcing journey.
           </p>
 
           <a href="/services" className="btn btn-green services-btn">

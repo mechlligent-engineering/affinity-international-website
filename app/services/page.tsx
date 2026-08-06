@@ -39,7 +39,7 @@ const services = [
     },
 
     {
-        title: "Contract Manufacturing",
+        title: "Manufacturing Coordination",
 
         image: "/images/services/manufacturing.jpg",
 
@@ -114,9 +114,9 @@ export default function ServicesPage() {
             </span>
 
             <h1 className="page-hero-title">
-                Engineering & Manufacturing
+                Engineering Sourcing &
                 <br />
-                Services
+                Manufacturing Services
             </h1>
 
            <p className="page-hero-description">
@@ -462,7 +462,7 @@ export default function ServicesPage() {
 
             <div className="process-card">
                 <div className="icon">📄</div>
-                <h3>Share Requirements</h3>
+                <h3>Share Your Drawings & Requirements</h3>
                 <p>Tell us your product specifications and business needs.</p>
             </div>
 
@@ -688,7 +688,7 @@ export default function ServicesPage() {
             </span>
 
             <h2 className="section-title">
-                A Smarter Way to Source
+                A Smarter Way to Source from India
             </h2>
 
             <p className="section-description">
@@ -978,9 +978,7 @@ export default function ServicesPage() {
                 </h2>
 
                 <p className="section-description network-intro">
-                    Through established manufacturing relationships across India,
-                    Affinity connects each project with suppliers suited to its
-                    technical, quality, and production requirements.
+                    Through our network of qualified manufacturing partners across India, Affinity connects every project with the right engineering and production capability.
                 </p>
 
 

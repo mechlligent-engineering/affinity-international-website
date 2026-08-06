@@ -32,15 +32,12 @@ export default function Industries() {
         </span>
 
         <h2 className="section-title industries-title">
-          16+ Manufacturing Capabilities,<br />
-          One Trusted Engineering Network
+          Engineering Capabilities,<br />
+          Delivered Through One Trusted Network
         </h2>
 
         <p className="section-description industry-subtitle">
-          From agricultural machinery components and CNC machining to
-          fabrication, castings, assemblies and export logistics,
-          Affinity International delivers complete engineering sourcing
-          solutions through one trusted manufacturing network.
+Through our network of qualified manufacturing partners, Affinity International delivers engineering sourcing, manufacturing coordination, quality assurance and export solutions across multiple industrial sectors.
         </p>
 </Reveal>
         <div className="capability-grid">

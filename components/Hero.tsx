@@ -16,15 +16,12 @@ export default function Hero() {
           </span>
 
           <h1>
-            Your Gateway to Trusted
-            <span>  Indian Manufacturing</span>
+            One Partner for Complete Engineering
+            <span>  Sourcing Solutions</span>
           </h1>
 
           <p>
-            Affinity International connects global buyers with a trusted network
-            of qualified Indian manufacturers—from engineering review and
-            supplier selection through production, quality assurance, assembly,
-            and worldwide export logistics.
+Affinity International provides global buyers with a single, accountable sourcing and export partner backed by a trusted network of qualified Indian manufacturers. From supplier selection and production coordination to quality assurance and global delivery, every project is managed through one trusted point of contact.
           </p>
 
         </div>

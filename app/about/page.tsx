@@ -28,7 +28,7 @@ const processSteps = [
   },
   {
     no: "03",
-    title: "Manufacturer Selection",
+    title: "Qualified Partner Selection",
     desc: "The most suitable manufacturing partner is selected from our trusted network.",
     icon: <Factory size={28} />,
   },
@@ -46,8 +46,8 @@ const processSteps = [
   },
   {
     no: "06",
-    title: "Manufacturing",
-    desc: "Components are manufactured using approved processes.",
+    title: "Production Coordination",
+    desc: "Production is coordinated through qualified manufacturing partners using approved processes.",
     icon: <Cog size={28} />,
   },
   {
@@ -119,17 +119,15 @@ export default function AboutPage() {
             <Reveal delay={0.2}>
 
             <h1>
-              Engineering Excellence.
+              Engineering Sourcing
               <br />
-              Global Manufacturing Partnerships.
+              Managed Through Trusted Manufacturing Partnerships.
             </h1>
             </Reveal>
             <Reveal delay={0.4}>
 
             <p>
-              Connecting global buyers with trusted Indian manufacturers
-              through engineering sourcing, contract manufacturing
-              coordination, quality assurance, and export solutions.
+Affinity International provides global buyers with a single accountable engineering sourcing and export partner backed by a trusted network of qualified Indian manufacturers.
             </p>
             </Reveal>
 
@@ -167,10 +165,7 @@ export default function AboutPage() {
       </h2>
 
       <p>
-        Affinity International is an India-based engineering sourcing,
-        contract manufacturing coordination, and export company dedicated
-        to connecting global businesses with trusted manufacturing
-        capabilities across India.
+Affinity International is an India-based engineering sourcing, manufacturing coordination and export company supporting global businesses through a trusted network of qualified Indian manufacturing partners.
       </p>
 
       <p>
@@ -184,7 +179,7 @@ export default function AboutPage() {
 
         <h3>One Partner.</h3>
 
-        <p>Complete Manufacturing Solution.</p>
+        <p>Complete Sourcing & Export Solution.</p>
 
       </div>
 
@@ -374,13 +369,11 @@ export default function AboutPage() {
       </span>
 
       <h2 className="section-title">
-        Connecting Global Buyers with Trusted Indian Manufacturing
+        Supporting Global Buyers Through Trusted Manufacturing Partnerships
       </h2>
 
       <p>
-        We support international businesses by connecting them with reliable
-        manufacturing partners, engineering expertise and seamless export
-        coordination across multiple industries.
+Supporting international businesses through engineering sourcing, manufacturing coordination, quality assurance and export management across multiple industries.
       </p>
 
     </div>
@@ -426,7 +419,7 @@ export default function AboutPage() {
         <div className="global-card primary-card">
 
           <h3 className="card-title">
-            Contract Manufacturing
+            Manufacturing Coordination
           </h3>
 
           <p className="card-text">

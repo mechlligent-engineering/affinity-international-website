@@ -5,8 +5,158 @@ import Reveal from "@/components/Reveal";
 
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-
+import { useState } from "react";
+import { supabase } from "@/lib/supabase";
 export default function ContactPage() {
+
+    const [loading, setLoading] = useState(false);
+
+    const [success, setSuccess] = useState("");
+
+    const [error, setError] = useState("");
+
+    const [formData, setFormData] = useState({
+        full_name: "",
+        company: "",
+        email: "",
+        phone: "",
+        country: "",
+        product_category: "",
+        quantity: "",
+        message: "",
+        privacy_accepted: false,
+    });
+    const [selectedFile, setSelectedFile] = useState<File | null>(null);
+    const handleChange = (
+        e: React.ChangeEvent<
+            HTMLInputElement |
+            HTMLTextAreaElement |
+            HTMLSelectElement
+        >
+    ) => {
+
+        const { name, value, type } = e.target;
+
+        setFormData({
+            ...formData,
+            [name]:
+                type === "checkbox"
+                    ? (e.target as HTMLInputElement).checked
+                    : value,
+        });
+
+    };
+
+    const handleSubmit = async (
+        e: React.FormEvent
+    ) => {
+
+        e.preventDefault();
+
+        setLoading(true);
+        setError("");
+        setSuccess("");
+
+        if (!formData.privacy_accepted) {
+            setError("Please accept the Privacy Policy.");
+            setLoading(false);
+            return;
+        }
+
+        let fileUrl = "";
+
+if (selectedFile) {
+
+    const fileName =
+        `${Date.now()}-${selectedFile.name}`;
+
+    const { error: uploadError } =
+        await supabase.storage
+            .from("enquiry-files")
+            .upload(fileName, selectedFile);
+
+    if (uploadError) {
+
+    
+        setError(uploadError.message);
+
+        setLoading(false);
+
+        return;
+    }
+
+    const { data } =
+        supabase.storage
+            .from("enquiry-files")
+            .getPublicUrl(fileName);
+
+    fileUrl = data.publicUrl;
+}
+
+
+
+
+    const { data, error } = await supabase
+    .from("enquiries")
+    .insert([
+        {
+        full_name: formData.full_name,
+        company: formData.company,
+        email: formData.email,
+        phone: formData.phone,
+        country: formData.country,
+        product_category: formData.product_category,
+        quantity: formData.quantity,
+        message: formData.message,
+        privacy_accepted: formData.privacy_accepted,
+        file_url: fileUrl,
+        status: "New",
+        },
+    ])
+
+        if (error) {
+            setError("Something went wrong. Please try again.");
+            return;
+        }
+        else {
+
+            await fetch("/api/send-email", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                },
+                body: JSON.stringify({
+                    full_name: formData.full_name,
+                    company: formData.company,
+                    email: formData.email,
+                    phone: formData.phone,
+                    country: formData.country,
+                    product_category: formData.product_category,
+                    quantity: formData.quantity,
+                    message: formData.message,
+                    file_url: fileUrl,
+                }),
+            });
+
+            setSuccess("Thank you! Your enquiry has been submitted successfully.");
+
+            setFormData({
+                full_name: "",
+                company: "",
+                email: "",
+                phone: "",
+                country: "",
+                product_category: "",
+                quantity: "",
+                message: "",
+                privacy_accepted: false,
+            });
+            setSelectedFile(null);
+        }
+
+        setLoading(false);
+
+    };
 
     return (
 
@@ -31,10 +181,7 @@ export default function ContactPage() {
                         </h1>
 
                         <p className="section-description contact-description">
-                            Looking for reliable engineering manufacturing or
-                            sourcing solutions? Share your requirements with us
-                            and our team will provide the right solution tailored
-                            to your business.
+                            Looking for a reliable engineering sourcing and manufacturing partner? Share your technical requirements, drawings or samples, and our engineering team will evaluate your project, identify the most suitable manufacturing partner and coordinate the complete production process.
                         </p>
 
                     </Reveal>
@@ -71,7 +218,7 @@ export default function ContactPage() {
                                     the most suitable manufacturing solution.
                                 </p>
 
-                                <form>
+                                <form onSubmit={handleSubmit}>
 
                                     <div className="form-grid">
 
@@ -79,8 +226,12 @@ export default function ContactPage() {
                                             <div className="form-group">
                                                 <label>Company Name</label>
                                                 <input
-                                                    type="text"
-                                                    placeholder="Your Company"
+                                                type="text"
+                                                name="company"
+                                                placeholder="Your Company"
+                                                value={formData.company}
+                                                onChange={handleChange}
+                                                required
                                                 />
                                             </div>
                                         </Reveal>
@@ -89,8 +240,12 @@ export default function ContactPage() {
                                             <div className="form-group">
                                                 <label>Contact Person</label>
                                                 <input
-                                                    type="text"
-                                                    placeholder="Full Name"
+                                                type="text"
+                                                name="full_name"
+                                                placeholder="Full Name"
+                                                value={formData.full_name}
+                                                onChange={handleChange}
+                                                required
                                                 />
                                             </div>
                                         </Reveal>
@@ -99,9 +254,13 @@ export default function ContactPage() {
                                             <div className="form-group">
                                                 <label>Email Address</label>
                                                 <input
-                                                    type="email"
-                                                    placeholder="example@email.com"
-                                                />
+                                                type="email"
+                                                name="email"
+                                                placeholder="example@email.com"
+                                                value={formData.email}
+                                                onChange={handleChange}
+                                                required
+                                                / >
                                             </div>
                                         </Reveal>
 
@@ -109,8 +268,11 @@ export default function ContactPage() {
                                             <div className="form-group">
                                                 <label>Phone Number</label>
                                                 <input
-                                                    type="tel"
-                                                    placeholder="+91 XXXXX XXXXX"
+                                                type="tel"
+                                                name="phone"
+                                                placeholder="+91 XXXXX XXXXX"
+                                                value={formData.phone}
+                                                onChange={handleChange}
                                                 />
                                             </div>
                                         </Reveal>
@@ -119,8 +281,12 @@ export default function ContactPage() {
                                             <div className="form-group">
                                                 <label>Country</label>
                                                 <input
-                                                    type="text"
-                                                    placeholder="Country"
+                                                type="text"
+                                                name="country"
+                                                placeholder="Country"
+                                                value={formData.country}
+                                                onChange={handleChange}
+                                                required
                                                 />
                                             </div>
                                         </Reveal>
@@ -129,20 +295,25 @@ export default function ContactPage() {
                                             <div className="form-group">
                                                 <label>Product Category</label>
 
-                                                <select>
+                                            <select
+                                                name="product_category"
+                                                value={formData.product_category}
+                                                onChange={handleChange}
+                                                required
+                                                >
+                                                <option value="" disabled>
+                                                    Select Category
+                                                </option>
 
-                                                    <option>Select Category</option>
-                                                    <option>Agricultural Components</option>
-                                                    <option>CNC Machining</option>
-                                                    <option>Castings</option>
-                                                    <option>Forgings</option>
-                                                    <option>Rubber Components</option>
-                                                    <option>Plastic Components</option>
-                                                    <option>Custom Manufacturing</option>
-                                                    <option>Other</option>
-
-                                                </select>
-
+                                                <option>Agricultural Components</option>
+                                                <option>CNC Machining</option>
+                                                <option>Castings</option>
+                                                <option>Forgings</option>
+                                                <option>Rubber Components</option>
+                                                <option>Plastic Components</option>
+                                                <option>Custom Manufacturing</option>
+                                                <option>Other</option>
+                                            </select>
                                             </div>
                                         </Reveal>
 
@@ -157,8 +328,11 @@ export default function ContactPage() {
                                             </label>
 
                                             <input
-                                                type="text"
-                                                placeholder="Example : 1000 Pieces"
+                                            type="text"
+                                            name="quantity"
+                                            placeholder="Example : 1000 Pieces"
+                                            value={formData.quantity}
+                                            onChange={handleChange}
                                             />
 
                                         </div>
@@ -172,11 +346,14 @@ export default function ContactPage() {
                                             <label>
                                                 Requirement Details
                                             </label>
-
                                             <textarea
-                                                rows={6}
-                                                placeholder="Describe your product requirements..."
-                                            ></textarea>
+                                            rows={6}
+                                            name="message"
+                                            placeholder="Describe your product requirements..."
+                                            value={formData.message}
+                                            onChange={handleChange}
+                                            required
+                                            />
 
                                         </div>
 
@@ -187,25 +364,83 @@ export default function ContactPage() {
                                         <div className="form-group">
 
                                             <label>
-                                                Upload Drawing / PDF (Optional)
+                                                Upload Drawings / CAD Files / Samples (Optional)
                                             </label>
 
-                                            <input type="file" />
+                                            <input
+                                                type="file"
+                                                accept=".pdf,.dwg,.dxf,.step,.stp,.zip,.jpg,.jpeg,.png"
+                                                onChange={(e) => {
+                                                    if (e.target.files && e.target.files.length > 0) {
+                                                        setSelectedFile(e.target.files[0]);
+                                                    }
+                                                }}
+                                            />
 
                                         </div>
 
                                     </Reveal>
+                                    <Reveal delay={0.5}>
 
-                                    <Reveal delay={0.55}>
+                                    <div className="privacy-check">
 
-                                        <button
-                                            type="submit"
-                                            className="btn btn-green"
-                                        >
-                                            Request a Quote
-                                        </button>
+                                        <label>
 
-                                    </Reveal>
+                                            <input
+                                            type="checkbox"
+                                            name="privacy_accepted"
+                                            checked={formData.privacy_accepted}
+                                            onChange={handleChange}
+                                            required
+                                            />
+
+                                            <span>
+                                                I agree to the{" "}
+                                                <a href="/privacy">
+                                                    Privacy Policy
+                                                </a>{" "}
+                                                and consent to Affinity International storing my enquiry and uploaded files solely for responding to my request.
+                                            </span>
+
+                                        </label>
+
+                                    </div>
+
+                                </Reveal>
+
+                                <Reveal delay={0.55}>
+
+                                    <button
+                                        type="submit"
+                                        className="btn btn-green"
+                                        disabled={loading}
+                                    >
+                                        {loading ? "Submitting..." : "Request a Quote"}
+                                    </button>
+                                    {success && (
+                                    <p className="success-message">
+                                        {success}
+                                    </p>
+                                    )}
+
+                                    {error && (
+                                    <p className="error-message">
+                                        {error}
+                                    </p>
+                                    )}
+
+                                </Reveal>
+
+                                <Reveal delay={0.6}>
+
+                                    <p className="response-time">
+
+                                        Initial response within
+                                        <strong> 24–48 business hours.</strong>
+
+                                    </p>
+
+                                </Reveal>
 
                                 </form>
 
@@ -224,13 +459,12 @@ export default function ContactPage() {
                                 </span>
 
                                 <h2 className="section-title">
-                                    Let's Talk
+                                    Speak With Our Engineering Team
                                 </h2>
 
                                 <p className="section-description">
                                     Reach out directly through phone, email or
-                                    visit our office. We are happy to discuss
-                                    your manufacturing requirements.
+                                    visit our office. We're ready to discuss your engineering, sourcing and manufacturing requirements and recommend the most suitable manufacturing solution.
                                 </p>
 
                                 <Reveal delay={0.3}>

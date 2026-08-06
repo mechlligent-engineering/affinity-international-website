@@ -32,17 +32,13 @@ export default function Agricultural() {
               </span>
 
               <h2 className="section-title">
-                Agricultural Manufacturing -
+                Agricultural Engineering -
                 <br />
-                Our Strongest Manufacturing Segment
+                Our Core Specialization
               </h2>
 
               <p className="section-description agriculture-description">
-                Affinity International specializes in sourcing and manufacturing
-                high-quality agricultural machinery components through a trusted
-                network of certified Indian manufacturing partners. From tractor
-                assemblies to precision gearbox components, we provide reliable,
-                export-ready engineering solutions for OEMs across the globe.
+                Affinity International specializes in sourcing and coordinating the manufacture of agricultural engineering components through a trusted network of qualified Indian manufacturing partners. From tractor assemblies to precision gearbox components, every project is managed with strict quality oversight and export-ready execution.
               </p>
             </Reveal>
 
@@ -93,7 +89,7 @@ export default function Agricultural() {
 <Image
     src="/images/tractor.jpg"
     alt="Agricultural Machinery"
-    width={900}
+    width={700}
     height={480}
     className="agriculture-img"
 />

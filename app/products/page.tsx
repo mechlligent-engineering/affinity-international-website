@@ -56,17 +56,13 @@ export default function ProductsPage() {
 
                             Products We Source
                             <br />
-                            & Manufacture
+                            & Deliver
 
                         </h1>
 
                         <p className="page-hero-description">
 
-                            Explore our diverse portfolio of engineering
-                            components manufactured through India's trusted
-                            supplier network. From precision machining to
-                            fabricated assemblies, every product is backed by
-                            quality assurance and engineering expertise.
+                        Explore our portfolio of engineering components sourced and manufactured through our network of qualified Indian manufacturing partners. Every product is supported by engineering review, quality assurance and global export coordination.
 
                         </p>
 
@@ -124,8 +120,7 @@ export default function ProductsPage() {
 
                                 Whether your requirement involves castings,
                                 CNC machining, forgings, fabricated assemblies
-                                or custom-engineered parts, we connect your
-                                project with the right manufacturing capability.
+                                or custom-engineered parts, we identify the right manufacturing partner and manage the complete sourcing process from engineering review to global delivery.
 
                             </p>
 
@@ -300,7 +295,7 @@ alt={product.title}
 
 <button>
 
-View Details →
+Explore Product →
 
 </button>
 
@@ -434,15 +429,11 @@ id="product-details"
                 </span>
 
                 <h2 className="section-title">
-                    Can't Find Your Product?
+                    Looking for a Product Not Listed?
                 </h2>
 
                 <p className="section-description">
-                    We manufacture products according to customer drawings,
-                    samples and specifications. Our experienced engineering
-                    team develops precision-engineered components tailored to
-                    your exact application, industry requirements and quality
-                    standards.
+                    We manufacture custom engineering components according to customer drawings, samples and technical specifications. From prototype development to full-scale production, Affinity International coordinates the complete manufacturing process through its trusted partner network while ensuring quality and export readiness.
                 </p>
 
             </div>

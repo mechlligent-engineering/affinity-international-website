@@ -55,21 +55,17 @@ export default function ProductPortfolio() {
             </span>
 
             <h2 className="section-title">
-              Products We Source & Manufacture
+              Products We Source & Deliver
             </h2>
 
             <p className="section-description">
-              Over the years, Affinity International has successfully delivered
-              a diverse range of engineering components and industrial products
-              through our trusted manufacturing network, providing reliable
-              solutions tailored to customer drawings, specifications, and
-              quality requirements.
+Affinity International supplies engineering components manufactured through our qualified partner network. Every product is sourced according to customer specifications, quality requirements and delivery expectations, while Affinity manages coordination from enquiry to shipment.
             </p>
 
 <div className="portfolio-btn-wrap">
 
     <a href="/products" className="btn btn-green">
-        Explore Complete Portfolio
+        Explore Our Capabilities
     </a>
 
 </div>

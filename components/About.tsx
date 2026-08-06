@@ -26,7 +26,7 @@ export default function About() {
 
             <div>
                 <strong>Partner</strong>
-                <p>End-to-End Manufacturing</p>
+                <p>Complete Sourcing Solution</p>
             </div>
         </div>
 
@@ -53,7 +53,7 @@ export default function About() {
           </span>
 
           <h2 className="section-title">
-            Your Trusted Engineering Sourcing & Manufacturing Partner
+Your Trusted Engineering Sourcing & Export Partner          
           </h2>
 
           <p className="section-description">
