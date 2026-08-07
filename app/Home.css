@@ -92,7 +92,12 @@ LOGO
 
 }
 
+.brand-logo img{
 
+    animation:
+        logoEntrance .9s ease forwards,
+        logoGlow 2.5s ease .9s;
+}
 .brand-logo img{
 
     position:absolute;
@@ -112,9 +117,18 @@ LOGO
     object-fit:contain;
 
     z-index:20;
+    filter:
+    drop-shadow(0 0 4px rgba(212,175,55,.28))
+    drop-shadow(0 0 8px rgba(212,175,55,.18));
+
+    transition: filter .4s ease;
 
 }
-
+.brand:hover .brand-logo img{
+    filter:
+        drop-shadow(0 0 8px rgba(212,175,55,.45))
+        drop-shadow(0 0 18px rgba(212,175,55,.28));
+}
 
 /*==================================================
 COMPANY NAME
@@ -129,6 +143,8 @@ COMPANY NAME
     justify-content:center;
 
     line-height:1;
+    animation:
+    brandText .9s ease .25s both;
 
 }
 
@@ -144,8 +160,15 @@ COMPANY NAME
     letter-spacing:3.5px;
 
     color:var(--gold);
+    text-shadow:
+    0 2px 4px rgba(0,0,0,.45),
+    0 0 8px rgba(212,175,55,.15);
 
-}
+    transition:
+        text-shadow .4s ease,
+        color .4s ease;
+    }
+
 
 
 .brand-international{
@@ -161,11 +184,35 @@ COMPANY NAME
     letter-spacing:2.5px;
 
     color:var(--gold);
+        text-shadow:
+    0 2px 4px rgba(0,0,0,.45),
+    0 0 8px rgba(212,175,55,.15);
+
+    transition:
+        text-shadow .4s ease,
+        color .4s ease;
 
 }
 
+.brand:hover .brand-affinity,
+.brand:hover .brand-international{
 
+    text-shadow:
+        0 3px 6px rgba(0,0,0,.55),
+        0 0 12px rgba(212,175,55,.28);
+}
 
+.brand{
+
+    transition:
+        transform .35s ease;
+}
+
+.brand:hover{
+
+    transform:
+        translateY(-1px);
+}
 /*==================================================
 NAVIGATION
 ==================================================*/
@@ -493,7 +540,70 @@ NAVBAR RESPONSIVE
 
 }
 
+@keyframes logoEntrance{
 
+    from{
+
+        opacity:0;
+
+        transform:
+            translate(-50%,-32%)
+            scale(.92);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translate(-50%,-42%)
+            scale(1);
+    }
+
+}
+
+@keyframes logoGlow{
+
+    0%{
+
+        filter:none;
+    }
+
+    50%{
+
+        filter:
+            drop-shadow(0 0 16px rgba(212,175,55,.55))
+            drop-shadow(0 0 28px rgba(212,175,55,.35));
+    }
+
+    100%{
+
+        filter:
+            drop-shadow(0 0 6px rgba(212,175,55,.28))
+            drop-shadow(0 0 14px rgba(212,175,55,.18));
+    }
+
+}
+
+@keyframes brandText{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateY(10px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateY(0);
+    }
+
+}
 
 /*==================================================
 HERO
@@ -615,7 +725,7 @@ HERO LAYOUT
 
     width:100%;
 
-    max-width:1300px;
+    max-width:1380px;
 
     margin:auto;
 
@@ -712,7 +822,7 @@ DESCRIPTION
 
 .hero-panel p{
 
-    max-width:500px;
+    max-width:590px;
 
     margin-bottom:50px;
 
@@ -1286,42 +1396,27 @@ CARD
 
 .product-card{
     background:#F8F4EC;
-
     border:1px solid rgba(255,255,255,.08);
-
     box-shadow:
         0 10px 25px rgba(0,0,0,.18);
-
     border-radius: 22px;
-
     overflow: hidden;
-
     transition: all .35s ease;
-
     display: flex;
     flex-direction: column;
-
     height: 100%;
-
 }
 
 .product-card:hover{
-
     transform: translateY(-8px);
-
     border-color: rgba(128,0,0,.22);
-
     box-shadow:
         0 20px 45px rgba(0,0,0,.12);
-
 }
 
 .product-image{
-
     overflow:hidden;
-
     border-radius:22px 22px 0 0;
-
 }
 
 .product-card img{
