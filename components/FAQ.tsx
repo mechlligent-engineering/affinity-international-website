@@ -7,7 +7,7 @@ const faqs = [
   {
     question: "What types of manufacturing projects does Affinity support?",
     answer:
-      "Affinity supports a wide range of engineering and manufacturing requirements, from precision components and fabricated parts to assemblies and production-ready products across multiple industries.",
+      "Affinity International supports precision manufacturing, engineering sourcing, fabricated components, machined parts, assemblies, castings, forgings, and custom manufacturing projects across multiple industries.",
   },
   {
     question: "Can you work from our drawings and specifications?",
@@ -17,12 +17,12 @@ const faqs = [
   {
     question: "How does Affinity select manufacturing suppliers?",
     answer:
-      "Suppliers are evaluated based on manufacturing capability, technical suitability, quality standards, production capacity, and the specific requirements of your project.",
+      "Manufacturing partners are carefully evaluated based on technical capability, production capacity, quality systems, certifications, delivery performance, and their ability to meet your specific project requirements.",
   },
   {
     question: "How do you manage quality during production?",
     answer:
-      "Quality is managed through production monitoring, process inspections, final inspections, and appropriate quality documentation before products are approved for dispatch.",
+      "Quality is ensured through supplier audits, production monitoring, in-process inspections, final quality checks, and inspection reports before shipment.",
   },
   {
     question: "Can you coordinate multiple suppliers for one project?",
@@ -32,7 +32,7 @@ const faqs = [
   {
     question: "Do you support export and international delivery?",
     answer:
-      "Yes. We support export documentation, freight coordination, customs requirements, shipment tracking, and international delivery.",
+      "Yes. We support export documentation, freight coordination, customs clearance assistance, shipment tracking, and international logistics to ensure smooth worldwide delivery.",
   },
 ];
 

@@ -84,15 +84,15 @@ export default function ProductsPage() {
 
                     <div className="products-intro-grid">
                         <Reveal direction="left">
-
+<Reveal>
                         <div className="products-intro-image">
 
                             <img
-                                src="/images/products/product-network.avif"
+                                src="/images/products/product-network.jpg"
                                 alt="Engineering Products"
                             />
 
-                        </div>
+                        </div></Reveal>
                         </Reveal>
                         <Reveal direction="right">
 

@@ -79,9 +79,9 @@ FAQ ITEM
 .faq-item {
     position: relative;
 
-    background: #ffffff;
+    background: var(--surface);
 
-    border: 1px solid #eee4df;
+    border: --border-light;
 
     border-radius: 10px;
 
@@ -196,7 +196,7 @@ NUMBER
 
     background: #fbf6ec;
 
-    font-family: "Manrope", sans-serif;
+    font-family: var(--font-heading);
 
     font-size: 0.68rem;
 
@@ -374,7 +374,7 @@ ANSWER
         20px
         70px;
 
-    font-family: "Poppins", sans-serif;
+    font-family:var(--font-body);
 
     font-size: 0.82rem;
 
@@ -382,7 +382,7 @@ ANSWER
 
     font-weight: 400;
 
-    color: #665d5e;
+    color: var(--text-secondary);
 }
 
 
