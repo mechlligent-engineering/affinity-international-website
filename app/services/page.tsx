@@ -143,13 +143,14 @@ export default function ServicesPage() {
         <div className="before-grid">
 
             <div className="before-image">
-
+<Reveal>
                 <img
                     src="/images/services/why-affinity-flow.png"
                     alt="Why Choose Affinity"
                 />
-
+</Reveal>
             </div>
+
             <Reveal>
             <div className="before-content">
 

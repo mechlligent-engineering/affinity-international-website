@@ -630,6 +630,11 @@ HERO SECTION
         center center/cover
         no-repeat;
 
+    background:
+    url("/images/hero.png")
+    center center/cover
+    no-repeat;
+
     animation:heroZoom 18s ease-in-out infinite alternate;
 
 }
@@ -729,7 +734,7 @@ HERO LAYOUT
 
     margin:auto;
 
-    padding:0 45px;
+    padding:0px;
 
     display:flex;
 
@@ -1513,16 +1518,22 @@ INDUSTRIES
 INDUSTRIES
 ==================================================*/
 
+
 .industries{
     position:relative;
     padding:90px 0;
     overflow:hidden;
-    background: linear-gradient(
+
+background:
+    linear-gradient(
         135deg,
-        #5B3024 0%,
-        #714032 50%,
-        #4A241B 100%
-    );
+        rgba(50,24,18,.94) 0%,
+        rgba(72,36,27,.92) 50%,
+        rgba(40,18,14,.95) 100%
+    ),
+    url("/images/industries-bg.png")
+    center center / cover
+    no-repeat;
 }
 
 .industries::before{
@@ -1544,6 +1555,9 @@ INDUSTRIES
 
 .industries-title{
     color:#fff;
+
+    text-shadow:
+        0 3px 10px rgba(0,0,0,.45);
 }
 
 .industry-subtitle{
@@ -1576,8 +1590,8 @@ CAPABILITY PILLS
     gap:12px;
     padding:12px 18px;
 
-    background:rgba(255,255,255,.05);
-    border:1px solid rgba(255,255,255,.08);
+    background:rgba(30,15,12,.62);
+    border:1px solid rgba(255,255,255,.14);
     border-radius:18px;
 
     color:#fff;
@@ -2471,32 +2485,104 @@ FOOTER
     transparent 45%);
 }
 
-
-/*==================================================
-CTA
-==================================================*/
+/*==================================================*
+* CTA
+*==================================================*/
 
 .footer-cta{
     position:relative;
     padding:90px 0 80px;
     text-align:center;
     overflow:hidden;
+
+    /* Same base colour as the footer */
+    background:#4A241B;
+
     border-bottom:1px solid rgba(255,255,255,.06);
 }
 
+
+/*==================================================*
+* ANIMATED BACKGROUND
+*==================================================*/
+
+.footer-cta::after{
+    content:"";
+
+    position:absolute;
+    inset:-5%;
+
+    z-index:0;
+
+background:
+    linear-gradient(
+        to bottom,
+        rgba(45,20,15,.80) 0%,
+        rgba(55,25,18,.82) 45%,
+        rgba(58,27,20,.88) 75%,
+        #4A241B 100%
+    ),
+    url("/images/cta-bg.png")
+    center center / cover
+    no-repeat;
+
+    transform:scale(1);
+
+    animation:ctaBackgroundZoom 18s ease-in-out infinite alternate;
+
+    pointer-events:none;
+}
+
+
+/*==================================================*
+* BACKGROUND ZOOM
+*==================================================*/
+
+@keyframes ctaBackgroundZoom{
+
+    0%{
+        transform:scale(1);
+    }
+
+    100%{
+        transform:scale(1.08);
+    }
+
+}
+
+
+/*==================================================*
+* GOLD LIGHT EFFECT
+*==================================================*/
+
 .footer-cta::before{
     content:"";
+
     position:absolute;
+
     width:520px;
     height:520px;
+
     top:-220px;
     left:50%;
+
     transform:translateX(-50%);
+
     pointer-events:none;
-    background:radial-gradient(circle,
-        rgba(120,180,40,.08),
-        transparent 70%);
+
+    z-index:1;
+
+    background:radial-gradient(
+        circle,
+        rgba(217,180,59,.08),
+        transparent 70%
+    );
 }
+
+
+/*==================================================*
+* CTA CONTENT
+*==================================================*/
 
 .footer-cta .container{
     position:relative;
@@ -2511,8 +2597,13 @@ CTA
 .footer-cta-description{
     max-width:720px;
     margin:0 auto 40px;
-    color:#9ca8b7;
+    color:#d5dbe3;
 }
+
+
+/*==================================================*
+* CTA BUTTONS
+*==================================================*/
 
 .cta-buttons{
     display:flex;
@@ -2523,6 +2614,59 @@ CTA
 
 .footer-btn{
     padding:16px 34px;
+
+    border-radius:8px;
+
+    font-weight:600;
+
+    transition:var(--transition);
+}
+
+
+/* REQUEST A QUOTE */
+
+.cta-buttons .footer-btn:first-child{
+    background:var(--gold);
+
+    color:var(--maroon);
+
+    border:1px solid var(--gold);
+
+    box-shadow:none;
+}
+
+.cta-buttons .footer-btn:first-child:hover{
+    background:var(--gold-dark);
+
+    border-color:var(--gold-dark);
+
+    color:#fff;
+
+    transform:translateY(-2px);
+
+    box-shadow:
+        0 12px 28px rgba(185,148,41,.28);
+}
+
+
+/* CONTACT US */
+
+.cta-buttons .footer-btn:last-child{
+    background:rgba(0,0,0,.12);
+
+    color:#fff;
+
+    border:1px solid rgba(255,255,255,.35);
+}
+
+.cta-buttons .footer-btn:last-child:hover{
+    background:rgba(255,255,255,.08);
+
+    border-color:var(--gold);
+
+    color:var(--gold);
+
+    transform:translateY(-2px);
 }
 
 
@@ -2530,8 +2674,12 @@ CTA
 MAIN FOOTER
 ==================================================*/
 
+.footer{
+    background:#4A241B;
+}
 .footer-main{
     padding:65px 0;
+    background:#4A241B;
 }
 
 .footer-main .container{
@@ -2652,6 +2800,15 @@ CONTACT
     line-height:1.8;
     color:#fff;
 }
+.footer-contact a{
+    color:#fff;
+    text-decoration:none;
+    transition:var(--transition);
+}
+
+.footer-contact a:hover{
+    color:var(--gold);
+}
 
 .footer-contact svg{
     font-size:28px;
@@ -2679,8 +2836,9 @@ BOTTOM
 ==================================================*/
 
 .footer-bottom{
-    border-top:1px solid rgba(255,255,255,.06);
+    border-top:1px solid rgba(217,180,59,.30);
     padding:24px 0;
+    background:#4A241B;
 }
 
 .footer-bottom-wrap{

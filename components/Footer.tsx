@@ -119,33 +119,39 @@ Engineering sourcing, manufacturing coordination and export solutions delivered 
 
             {/* CONTACT */}
 
-            <div>
+<div>
 
-              <h4>Contact</h4>
+  <h4>Contact</h4>
 
-              <div className="footer-contact">
+  <div className="footer-contact">
 
-                <p>
-                  <FiMail />
-                  Info@aiglobalsourcing.com
-                </p>
+    <p>
+      <FiMail />
+      <a href="mailto:Info@aiglobalsourcing.com">
+        Info@aiglobalsourcing.com
+      </a>
+    </p>
 
-                <p>
-                  <FiPhone />
-                  +91-8590640870
-                </p>
+    <p>
+      <FiPhone />
+      <a href="tel:+918590640870">
+        +91-8590640870
+      </a>
+    </p>
 
-                <p>
-                  <FiMapPin />
-                  Affinity International Thuravoor, Angamaly
-                  Ernakulam Dist
-                  Kerala-683 572
-                  India.
-                </p>
+    <p>
+      <FiMapPin />
+      <span>
+        Affinity International<br />
+        Thuravoor, Angamaly<br />
+        Ernakulam District, Kerala – 683 572<br />
+        India
+      </span>
+    </p>
 
-              </div>
+  </div>
 
-            </div>
+</div>
 
           </div>
 

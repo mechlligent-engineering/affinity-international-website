@@ -145,7 +145,7 @@ Affinity International provides global buyers with a single accountable engineer
     <div className="about-company-image">
 
       <img
-        src="/images/1.jpg"
+        src="/images/123.png"
         alt="Affinity International Manufacturing"
       />
 

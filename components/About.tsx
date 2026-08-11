@@ -15,7 +15,7 @@ export default function About() {
     <div className="image-main">
 
         <Image
-          src="/images/1.jpg"
+          src="/images/1.png"
           alt="Manufacturing Facility"
           width={550}
           height={650}

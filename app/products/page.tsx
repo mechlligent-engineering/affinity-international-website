@@ -88,7 +88,7 @@ export default function ProductsPage() {
                         <div className="products-intro-image">
 
                             <img
-                                src="/images/products/product-network.jpg"
+                                src="/images/products/gem.png"
                                 alt="Engineering Products"
                             />
 
