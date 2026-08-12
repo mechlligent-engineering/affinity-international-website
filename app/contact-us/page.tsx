@@ -154,9 +154,6 @@ export default function ContactUsPage() {
                         <Reveal delay={0.26}>
 
                             <a
-                                href="https://www.google.com/maps/search/?api=1&query=Thuravoor%2C%20Angamaly%2C%20Ernakulam%20District%2C%20Kerala%2C%20India"
-                                target="_blank"
-                                rel="noopener noreferrer"
                                 className="contact-card"
                             >
 
@@ -175,11 +172,10 @@ export default function ContactUsPage() {
                                     </h3>
 
                                     <p>
-                                        Thuravoor, Angamaly,
-                                        <br />
-                                        Ernakulam District, Kerala,
-                                        <br />
-                                        India
+      First Floor, 6/262, Ajitha Tower,
+      Kottayi Puthuvassery Chengamanad Road,
+      Puthuvassery, Chengamanad Ernakulam, <br />Kerala – 683585,
+      India
                                     </p>
 
                                 </div>

@@ -3002,10 +3002,18 @@ MAIN FOOTER
 
 .footer-grid{
     display:grid;
-    grid-template-columns:2fr 1fr 1fr 1.2fr;
-    gap:70px;
+    grid-template-columns:2fr 1fr 1fr 1.5fr;
+    gap:55px;
+}
+.footer-contact p a{
+    color:#fff;
+    text-decoration:none;
+    line-height:1.8;
 }
 
+.footer-contact p a:hover{
+    color:var(--gold);
+}
 
 /*==================================================
 COMPANY
@@ -3294,3 +3302,226 @@ OUR PROCESS
 
 }
 
+
+/* =========================================
+   PROCESS IMAGE — MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .process-image {
+        width: 100%;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+    }
+
+    .process-image img {
+        width: 105%;
+        max-width: none;
+        height: auto;
+        flex-shrink: 0;
+    }
+
+}
+
+/* ==================================================
+   PROCESS IMAGE — CLICK TO ZOOM
+================================================== */
+
+.process-image {
+    position: relative;
+    cursor: zoom-in;
+}
+
+.process-image img {
+    display: block;
+}
+
+/* Zoom hint */
+
+.process-zoom-hint {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+
+    padding: 7px 12px;
+
+    border-radius: 20px;
+
+    background: rgba(0, 0, 0, 0.72);
+    color: #fff;
+
+    font-size: 0.8rem;
+    font-weight: 600;
+
+    pointer-events: none;
+
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+
+.process-image:hover .process-zoom-hint {
+    opacity: 1;
+}
+
+
+/* ==================================================
+   PROCESS LIGHTBOX
+================================================== */
+
+.process-lightbox {
+    position: fixed;
+    inset: 0;
+
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 30px;
+
+    background: rgba(0, 0, 0, 0.88);
+
+    cursor: zoom-out;
+
+    animation: processLightboxFade 0.2s ease;
+}
+
+.process-lightbox img {
+    max-width: 95vw;
+    max-height: 90vh;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+
+    border-radius: 8px;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+
+    cursor: default;
+
+    animation: processImageZoom 0.25s ease;
+}
+
+
+/* Close button */
+
+.process-lightbox-close {
+    position: absolute;
+
+    top: 20px;
+    right: 25px;
+
+    width: 46px;
+    height: 46px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    color: #fff;
+
+    font-size: 32px;
+    line-height: 1;
+
+    cursor: pointer;
+
+    z-index: 2;
+
+    transition: all 0.2s ease;
+}
+
+.process-lightbox-close:hover {
+    background: rgba(255, 255, 255, 0.25);
+
+    transform: scale(1.05);
+}
+
+
+/* ==================================================
+   ANIMATIONS
+================================================== */
+
+@keyframes processLightboxFade {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+@keyframes processImageZoom {
+
+    from {
+        opacity: 0;
+        transform: scale(0.92);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+
+/* ==================================================
+   MOBILE
+================================================== */
+
+@media (max-width: 768px) {
+
+    .process-image {
+        width: 100%;
+        overflow: hidden;
+
+        display: flex;
+        justify-content: center;
+    }
+
+    .process-image img {
+        width: 105%;
+        max-width: none;
+        height: auto;
+    }
+
+    .process-zoom-hint {
+        opacity: 1;
+
+        bottom: 8px;
+        right: 8px;
+
+        padding: 6px 10px;
+
+        font-size: 0.72rem;
+    }
+
+    .process-lightbox {
+        padding: 15px;
+    }
+
+    .process-lightbox img {
+        max-width: 96vw;
+        max-height: 85vh;
+    }
+
+    .process-lightbox-close {
+        top: 12px;
+        right: 12px;
+
+        width: 42px;
+        height: 42px;
+
+        font-size: 28px;
+    }
+
+}

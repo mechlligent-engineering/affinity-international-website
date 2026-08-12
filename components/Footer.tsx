@@ -145,15 +145,21 @@ Engineering sourcing, manufacturing coordination and export solutions delivered 
       </a>
     </p>
 
-    <p>
-      <FiMapPin />
-      <span>
-        Affinity International<br />
-        Thuravoor, Angamaly<br />
-        Ernakulam District, Kerala – 683 572<br />
-        India
-      </span>
-    </p>
+<p>
+  <FiMapPin />
+  <a
+    rel="noopener noreferrer"
+  >
+    <span>
+      Affinity International<br />
+      First Floor, 6/262, Ajitha Tower<br />
+      Kottayi Puthuvassery Chengamanad Road<br />
+      Puthuvassery, Chengamanad<br />
+      Ernakulam, Kerala – 683585<br />
+      India
+    </span>
+  </a>
+</p>
 
   </div>
 

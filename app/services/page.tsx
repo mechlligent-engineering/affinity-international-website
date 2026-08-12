@@ -1047,29 +1047,29 @@ export default function ServicesPage() {
 
                     {/* CONNECTION LINES */}
 
-                    <svg
-                        className="network-lines"
-                        viewBox="0 0 430 500"
-                        preserveAspectRatio="none"
-                    >
-                        {/* center → north */}
-                        <path d="M185 240 Q170 180 155 125" />
+<svg
+    className="network-lines"
+    viewBox="0 0 430 500"
+    preserveAspectRatio="none"
+>
+    {/* Center → North */}
+    <path d="M185 240 Q170 180 160 130" />
 
-                        {/* center → west */}
-                        <path d="M185 240 Q125 240 77 240" />
+    {/* Center → West */}
+    <path d="M185 240 Q125 240 83 245" />
 
-                        {/* center → west-central */}
-                        <path d="M185 240 Q145 270 120 295" />
+    {/* Center → West-Central */}
+    <path d="M185 240 Q145 270 126 300" />
 
-                        {/* center → east */}
-                        <path d="M185 240 Q235 230 284 240" />
+    {/* Center → East */}
+    <path d="M185 240 Q235 230 290 245" />
 
-                        {/* center → south-west */}
-                        <path d="M185 240 Q150 310 133 365" />
+    {/* Center → South-West */}
+    <path d="M185 240 Q150 310 139 370" />
 
-                        {/* center → south */}
-                        <path d="M185 240 Q170 340 163 415" />
-                    </svg>
+    {/* Center → South */}
+    <path d="M185 240 Q170 340 169 420" />
+</svg>
 
 
                     {/* CENTER BADGE */}

@@ -491,21 +491,18 @@ if (selectedFile) {
                                 </Reveal>
 
                                 <Reveal delay={0.46}>
-                                    <a
-                                        href="https://www.google.com/maps/search/?api=1&query=Thuravoor%2C%20Angamaly%2C%20Ernakulam%20District%2C%20Kerala%2C%20India"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="info-item info-item-link"
-                                    >
+                                    <div className="info-item">
                                         <h4>Office Address</h4>
+
                                         <span>
-                                            Thuravoor,
-                                            Angamaly,
-                                            Ernakulam District,
-                                            Kerala,
+                                            Affinity International<br />
+                                            First Floor, 6/262, Ajitha Tower,<br />
+                                            Kottayi Puthuvassery Chengamanad Road,<br />
+                                            Puthuvassery, Chengamanad<br />
+                                            Ernakulam, Kerala – 683585<br />
                                             India
                                         </span>
-                                    </a>
+                                    </div>
                                 </Reveal>
 
                                 <Reveal delay={0.54}>
