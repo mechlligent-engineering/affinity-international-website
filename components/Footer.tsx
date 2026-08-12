@@ -8,6 +8,8 @@ import {
 
 from "react-icons/fi";
 import Image from "next/image";
+import Reveal from "./Reveal";
+
 export default function Footer() {
   return (
     <footer className="footer">
@@ -17,13 +19,14 @@ export default function Footer() {
       <section className="footer-cta">
 
         <div className="container">
-
+<Reveal>
           <h2 className="section-title footer-cta-title">Ready to Get Started?</h2>
-
+</Reveal>
+<Reveal>
           <p className="section-description footer-cta-description">
 Partner with Affinity International for engineering sourcing, manufacturing coordination, quality assurance and global export solutions—all managed through one trusted point of contact.          
           </p>
-
+</Reveal><Reveal>
           <div className="cta-buttons">
 
             <a href="/contact" className="btn btn-outline-light footer-btn">
@@ -36,7 +39,7 @@ Partner with Affinity International for engineering sourcing, manufacturing coor
             </a>
 
           </div>
-
+</Reveal>
         </div>
 
       </section>
@@ -52,7 +55,7 @@ Partner with Affinity International for engineering sourcing, manufacturing coor
             {/* LEFT */}
 
             <div className="footer-company">
-
+<Reveal>
               <div className="footer-logo">
 
               <Image
@@ -63,7 +66,8 @@ Partner with Affinity International for engineering sourcing, manufacturing coor
               />
 
             </div>
-
+</Reveal>
+<Reveal>
               <p className="section-description footer-company-description">
 Engineering sourcing, manufacturing coordination and export solutions delivered through a trusted network of qualified Indian manufacturing partners.
               </p>
@@ -79,9 +83,9 @@ Engineering sourcing, manufacturing coordination and export solutions delivered 
 
 
               </div>
-
+</Reveal>
             </div>
-
+<Reveal>
             {/* COMPANY */}
 
             <div>
@@ -99,8 +103,8 @@ Engineering sourcing, manufacturing coordination and export solutions delivered 
               </ul>
 
             </div>
-
-
+</Reveal>
+<Reveal>
             {/* Products */}
 
             <div>
@@ -118,9 +122,9 @@ Engineering sourcing, manufacturing coordination and export solutions delivered 
               </ul>
 
             </div>
-
+</Reveal>
             {/* CONTACT */}
-
+<Reveal>
 <div>
 
   <h4>Contact</h4>
@@ -164,7 +168,7 @@ Engineering sourcing, manufacturing coordination and export solutions delivered 
   </div>
 
 </div>
-
+</Reveal>
           </div>
 
         </div>
