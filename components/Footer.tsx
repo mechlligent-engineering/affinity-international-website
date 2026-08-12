@@ -130,18 +130,18 @@ Engineering sourcing, manufacturing coordination and export solutions delivered 
     <p>
       <FiMail />
 <a
-    href="https://mail.google.com/mail/?view=cm&fs=1&to=info@affinityinternational.in"
+    href="https://mail.google.com/mail/?view=cm&fs=1&to=jjimexbiz@gmail.com"
     target="_blank"
     rel="noopener noreferrer"
 >
-        Info@aiglobalsourcing.com
+        jjimexbiz@gmail.com
       </a>
     </p>
 
     <p>
       <FiPhone />
-      <a href="tel:+918590640870">
-        +91-8590640870
+      <a href="tel:+919037673860">
+        +91-9037673860
       </a>
     </p>
 

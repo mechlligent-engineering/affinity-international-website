@@ -5,8 +5,6 @@ import Services from "@/components/Services";
 import Work from "@/components/Work";
 import WhyChoose from "@/components/WhyChoose";
 import Footer from "@/components/Footer";
-import CTA from "@/components/CTA";
-import BackToTop from "@/components/BackToTop";
 import Reveal from "@/components/Reveal";
 import Industries from "@/components/Industries";
 import Agricultural from "@/components/Agricultural";

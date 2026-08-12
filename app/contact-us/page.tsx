@@ -84,7 +84,7 @@ export default function ContactUsPage() {
                         <Reveal delay={0.1}>
 
                             <a
-                                href="tel:+918590640870"
+                                href="tel:+919037673860"
                                 className="contact-card"
                             >
 
@@ -99,7 +99,7 @@ export default function ContactUsPage() {
                                     </span>
 
                                     <h3>
-                                        +91 85906 40870
+                                        +91 9037673860
                                     </h3>
 
                                     <p>
@@ -118,7 +118,7 @@ export default function ContactUsPage() {
                         <Reveal delay={0.18}>
 
 <a
-    href="https://mail.google.com/mail/?view=cm&fs=1&to=info@affinityinternational.in"
+    href="https://mail.google.com/mail/?view=cm&fs=1&to=jjimexbiz@gmail.com"
     target="_blank"
     rel="noopener noreferrer"
     className="contact-card"
@@ -135,7 +135,7 @@ export default function ContactUsPage() {
                                     </span>
 
                                     <h3>
-                                        info@affinityinternational.in
+                                        jjimexbiz@gmail.com
                                     </h3>
 
                                     <p>

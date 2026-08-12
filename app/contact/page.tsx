@@ -470,23 +470,23 @@ if (selectedFile) {
 
                                 <Reveal delay={0.3}>
                                     <a
-                                        href="tel:+918590640870"
+                                        href="tel:+919037673860"
                                         className="info-item info-item-link"
                                     >
                                         <h4>Office Phone</h4>
-                                        <span>+91 85906 40870</span>
+                                        <span>+91 9037673860</span>
                                     </a>
                                 </Reveal>
 
                                 <Reveal delay={0.38}>
                                     <a
-                                        href="https://mail.google.com/mail/?view=cm&fs=1&to=info@affinityinternational.in"
+                                        href="https://mail.google.com/mail/?view=cm&fs=1&to=jjimexbiz@gmail.com"
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="info-item info-item-link"
                                     >
                                         <h4>Email</h4>
-                                        <span>info@affinityinternational.in</span>
+                                        <span>jjimexbiz@gmail.com</span>
                                     </a>
                                 </Reveal>
 
