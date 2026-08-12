@@ -507,3 +507,18 @@ color:#d62c2c;
 font-weight:600;
 
 }
+
+.info-item-link {
+    display: block;
+    text-decoration: none;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.info-item-link:hover h4 {
+    color: var(--primary);
+}
+
+.info-item-link:hover span {
+    color: var(--primary);
+}

@@ -469,21 +469,34 @@ if (selectedFile) {
                                 </p>
 
                                 <Reveal delay={0.3}>
-                                    <div className="info-item">
+                                    <a
+                                        href="tel:+918590640870"
+                                        className="info-item info-item-link"
+                                    >
                                         <h4>Office Phone</h4>
                                         <span>+91 85906 40870</span>
-                                    </div>
+                                    </a>
                                 </Reveal>
 
                                 <Reveal delay={0.38}>
-                                    <div className="info-item">
+                                    <a
+                                        href="https://mail.google.com/mail/?view=cm&fs=1&to=info@affinityinternational.in"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="info-item info-item-link"
+                                    >
                                         <h4>Email</h4>
                                         <span>info@affinityinternational.in</span>
-                                    </div>
+                                    </a>
                                 </Reveal>
 
                                 <Reveal delay={0.46}>
-                                    <div className="info-item">
+                                    <a
+                                        href="https://www.google.com/maps/search/?api=1&query=Thuravoor%2C%20Angamaly%2C%20Ernakulam%20District%2C%20Kerala%2C%20India"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="info-item info-item-link"
+                                    >
                                         <h4>Office Address</h4>
                                         <span>
                                             Thuravoor,
@@ -492,7 +505,7 @@ if (selectedFile) {
                                             Kerala,
                                             India
                                         </span>
-                                    </div>
+                                    </a>
                                 </Reveal>
 
                                 <Reveal delay={0.54}>

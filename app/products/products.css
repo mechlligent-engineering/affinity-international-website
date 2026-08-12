@@ -11,6 +11,14 @@ PRODUCTS HERO
     background-position:center;
 }
 
+@media(max-width:768px){
+
+    .page-hero.products-hero{
+        min-height:490px;
+    }
+
+}
+
 .products-hero-buttons{
 
     display:flex;

@@ -56,6 +56,14 @@ SERVICES HERO
 
 }
 
+@media(max-width:768px){
+
+    .page-hero.services-hero{
+        min-height:540px;
+    }
+
+}
+
 
 /*==================================================
 WHY AFFINITY INTRO
@@ -979,14 +987,26 @@ RESPONSIVE — MOBILE
     }
 
 
+    .services-section .container{
+        padding:0 16px;
+    }
+
+
     .services-orbit{
         grid-template-columns:1fr;
 
-        padding-top:240px;
+        gap:16px;
+
+        padding-top:0;
     }
 
 
     .services-center{
+        position:static;
+        top:auto;
+        left:auto;
+        transform:none;
+
         width:100%;
     }
 
@@ -996,17 +1016,27 @@ RESPONSIVE — MOBILE
     }
 
 
-    .orbit-service-card{
-        grid-template-columns:115px minmax(0,1fr);
+    .services-center h2 span{
+        white-space:normal;
+    }
 
-        height:200px;
+
+    .orbit-service-card{
+        grid-template-columns:100px minmax(0,1fr);
+
+        width:100%;
+        height:auto;
+        min-height:180px;
     }
 
 
     .orbit-service-card:hover{
-        grid-template-columns:115px minmax(0,1fr);
+        grid-template-columns:100px minmax(0,1fr);
 
-        height:390px;
+        height:auto;
+        min-height:180px;
+
+        transform:none;
     }
 
 

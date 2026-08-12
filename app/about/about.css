@@ -146,6 +146,23 @@
 
 }
 
+@media(max-width:768px){
+
+.about-company{
+    padding:60px 0;
+}
+
+.about-company-grid{
+    grid-template-columns:1fr;
+    gap:30px;
+}
+
+.about-highlight{
+    margin-top:28px;
+}
+
+}
+
 /*==================================================
 OUR FOUNDATION
 ==================================================*/
@@ -267,7 +284,22 @@ OUR FOUNDATION
 
 }
 
+@media(max-width:768px){
 
+.about-mvv{
+    padding:60px 0;
+}
+
+.about-mvv-grid{
+    grid-template-columns:1fr;
+    gap:20px;
+}
+
+.about-mvv-card{
+    min-height:auto;
+}
+
+}
 
 
 
@@ -653,6 +685,64 @@ CARD CONNECTORS
 
 }
 
+@media(max-width:768px){
+
+.about-process{
+    padding:60px 0;
+}
+
+.timeline{
+    margin-top:40px;
+}
+
+.timeline::before{
+    left:20px;
+}
+
+.timeline::after{
+    left:20px;
+    transform:none;
+}
+
+.timeline-item,
+.timeline-item.left,
+.timeline-item.right{
+    flex-direction:row;
+    align-items:flex-start;
+    justify-content:flex-start;
+    margin-left:0;
+    gap:14px;
+}
+
+.timeline-center{
+    position:static;
+    left:auto;
+    transform:none;
+}
+
+.timeline-number{
+    width:40px;
+    height:40px;
+    font-size:16px;
+    flex-shrink:0;
+}
+
+.timeline-line{
+    display:none;
+}
+
+.timeline-card{
+    width:auto;
+    flex:1;
+    padding:14px;
+}
+
+.timeline-card::after{
+    display:none;
+}
+
+}
+
 /*==================================================
 GLOBAL PRESENCE
 ==================================================*/
@@ -835,5 +925,58 @@ GLOBAL PRESENCE
     grid-template-columns:1fr;
 
 }
+
+}
+
+@media(max-width:768px){
+
+.about-global{
+    padding:50px 0;
+}
+
+.global-grid{
+    gap:30px;
+    margin-top:40px;
+}
+
+.global-map{
+    transform:none;
+}
+
+.global-map img{
+    width:100%;
+}
+
+.global-content{
+    gap:14px;
+}
+
+}
+
+/* =====================================================
+   ABOUT HERO - MOBILE HEIGHT FIX
+===================================================== */
+
+@media (max-width: 768px){
+
+    .about-hero{
+        height:auto;
+        min-height:490px;
+    }
+
+    .about-hero-overlay{
+        min-height:490px;
+    }
+
+    .about-hero h1{
+        font-size:2.25rem;
+        line-height:1.15;
+        margin-bottom:20px;
+    }
+
+    .about-hero p{
+        font-size:.95rem;
+        line-height:1.7;
+    }
 
 }

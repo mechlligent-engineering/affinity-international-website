@@ -31,7 +31,7 @@ Partner with Affinity International for engineering sourcing, manufacturing coor
               <FiArrowRight />
             </a>
 
-            <a href="/contact" className="btn btn-outline-light footer-btn">
+            <a href="/contact-us" className="btn btn-outline-light footer-btn">
               Contact Us
             </a>
 
@@ -73,8 +73,10 @@ Engineering sourcing, manufacturing coordination and export solutions delivered 
                 <span><FiGlobe /> Canada</span>
                 <span><FiGlobe /> Australia</span>
                 <span><FiGlobe /> Middle East</span>
-                <span><FiGlobe /> Africa</span>
                 <span><FiGlobe /> SE Asia</span>
+                <span><FiGlobe /> New Zealand</span>
+                <span><FiGlobe /> China</span>
+
 
               </div>
 
@@ -127,7 +129,11 @@ Engineering sourcing, manufacturing coordination and export solutions delivered 
 
     <p>
       <FiMail />
-      <a href="mailto:Info@aiglobalsourcing.com">
+<a
+    href="https://mail.google.com/mail/?view=cm&fs=1&to=info@affinityinternational.in"
+    target="_blank"
+    rel="noopener noreferrer"
+>
         Info@aiglobalsourcing.com
       </a>
     </p>

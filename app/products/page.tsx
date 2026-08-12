@@ -448,7 +448,7 @@ id="product-details"
                 </a>
 
                 <a
-                    href="/contact"
+                    href="/contact-us"
                     className="btn btn-outline-light"
                 >
                     Talk to Our Team
